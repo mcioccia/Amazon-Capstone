@@ -1,0 +1,11 @@
+{
+  "disclosure": "OpenAI Codex assisted. Educational purposes only; not investment advice.",
+  "checked_utc": "2026-12-02T22:11:32.254131+00:00",
+  "url": "https://genai.rcac.purdue.edu/api/models",
+  "authorization_sent": false,
+  "certificate_verification": true,
+  "hostname_check": true,
+  "scope": "Unauthenticated connection test only. Does not validate the user API key or perform an AI review.",
+  "http_status": 401,
+  "expected_unauthenticated_response": true
+}

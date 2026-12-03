@@ -1,0 +1,11 @@
+{
+  "disclosure": "OpenAI Codex assisted. Educational purposes only; not investment advice.",
+  "run_utc": "2026-12-02T21:02:07.624765+00:00",
+  "initial_load": "PASS",
+  "changed_cash_coverage": "1.03\u00d7",
+  "reset": "PASS",
+  "infeasible_reserve": "PASS",
+  "manual_protocol_view": "PASS",
+  "method": "Streamlit AppTest; not partner cold run",
+  "earlier_harness_issue": "First reset probe selected the first page button instead of the sidebar reset; corrected to use the reset widget key."
+}

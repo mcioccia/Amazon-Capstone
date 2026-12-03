@@ -1,0 +1,48 @@
+{
+  "disclosure": "OpenAI Codex assisted. Educational purposes only; not investment advice.",
+  "run_utc": "2026-12-02T21:19:16.848983+00:00",
+  "method": "Streamlit AppTest. Automated interaction checks, not visual screenshot inspection or partner cold run.",
+  "checks": [
+    {
+      "check": "All six analytical sections render",
+      "passed": true
+    },
+    {
+      "check": "Final-year balance sheet drilldown",
+      "passed": true
+    },
+    {
+      "check": "Cash-flow statement drilldown",
+      "passed": true
+    },
+    {
+      "check": "Infeasible stress displays honestly",
+      "passed": true
+    },
+    {
+      "check": "AWS change reruns corporate boundary",
+      "passed": true
+    },
+    {
+      "check": "Cash-spending control recomputes linked results",
+      "passed": true
+    },
+    {
+      "check": "No selected mix preserves evidence and corporate views",
+      "passed": true
+    },
+    {
+      "check": "Restore base works with all advanced views",
+      "passed": true
+    },
+    {
+      "check": "Manual AI route remains available without a key",
+      "passed": true
+    },
+    {
+      "check": "Evidence class filter",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

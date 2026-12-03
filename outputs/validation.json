@@ -1,0 +1,9 @@
+{
+  "disclosure": "OpenAI Codex assisted with code and documentation; the analyst owns the analysis and decision. Education only; not investment advice.",
+  "run_utc": "2026-12-02T22:26:06.272440+00:00",
+  "tests_run": 52,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "scope": "Automated development tests; not a human source check, partner cold run or locked prediction."
+}

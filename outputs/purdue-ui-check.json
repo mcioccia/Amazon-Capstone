@@ -1,0 +1,13 @@
+{
+  "disclosure": "OpenAI Codex assisted. Educational purposes only; not investment advice.",
+  "checked_utc": "2026-12-02T22:13:21.957609+00:00",
+  "scope": "Isolated automated UI test with mock model responses and a dummy key, not the user session or an actual AI review.",
+  "passed": true,
+  "checks": [
+    "Default app loads",
+    "Mock successful model list displays connection confirmation",
+    "Model available enables review",
+    "Mock failure displays its specific message",
+    "Failure clears stale models and disables review"
+  ]
+}
