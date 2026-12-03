@@ -1,0 +1,8 @@
+# OpenAI Codex assisted. Educational purposes only; not investment advice.
+[theme]
+base = "light"
+primaryColor = "#0E7490"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#172033"
+font = "sans serif"
