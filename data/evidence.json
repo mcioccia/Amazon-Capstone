@@ -1,0 +1,31 @@
+{
+  "disclosure": "Prepared with OpenAI Codex assistance. Educational purposes only; not investment advice.",
+  "checked_on": "2026-12-02",
+  "status": "Historical evidence packet. Assistant checked the linked pages; student independent check pending.",
+  "items": [
+    {
+      "id": "AMZN_OUTLOOK",
+      "published": "2026-02-05",
+      "source": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/",
+      "locator": "Andy Jassy quotation following full-year results",
+      "quote": "we expect to invest about $200 billion in capital expenditures across Amazon in 2026",
+      "context": "Management describes company-wide investment and several opportunities, including AI. This is an outlook, not a realized return or an AI-only spending disclosure. Treating the outlook as cash purchases in the model is an analyst convention."
+    },
+    {
+      "id": "AMZN_CAPACITY",
+      "published": "2026-02-06",
+      "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "locator": "Liquidity and Capital Resources, cash capital expenditures paragraph, page 23",
+      "quote": "both of which we expect to increase in 2026",
+      "context": "The two categories are technology infrastructure and fulfillment capacity. Much of the infrastructure supports AWS. Neither AWS revenue nor consolidated capital spending isolates AI economics."
+    },
+    {
+      "id": "AMZN_UNCERTAINTY",
+      "published": "2026-02-06",
+      "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "locator": "Liquidity and Capital Resources, liquidity outlook, page 23",
+      "quote": "any projections of future cash needs and cash flows are subject to substantial uncertainty",
+      "context": "Management expects liquidity sources to cover anticipated needs. That does not establish the payoff or funding availability assumed in a scenario."
+    }
+  ]
+}

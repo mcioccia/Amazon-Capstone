@@ -1,0 +1,41 @@
+{
+  "disclosure": "Prepared with OpenAI Codex assistance. Educational purposes only; not investment advice.",
+  "copied_on": "2026-12-02",
+  "files": [
+    {
+      "file": "reused/project1/model.py",
+      "source": "C:\\Users\\mac10\\Documents\\Codex\\2026-10-18\\new-chat\\Amazon-Project\\model.py",
+      "sha256": "23362bf7134d2ae270c8668811ab6b16fb9f896d3849a4d4ff3a031ccd070187"
+    },
+    {
+      "file": "reused/project1/inputs.json",
+      "source": "C:\\Users\\mac10\\Documents\\Codex\\2026-10-18\\new-chat\\Amazon-Project\\data\\inputs.json",
+      "sha256": "31c74c98921bf789b30b4d5a945ee32d60aee8005210d7ce66196c9fc659daf9"
+    },
+    {
+      "file": "reused/project2/analysis.py",
+      "source": "C:\\Users\\mac10\\finance-ai-work\\Project 2\\analysis.py",
+      "sha256": "18697df0562e5f721e4ca08297e3fbe0cc35b7b3809f000ef564828ed73d2073"
+    },
+    {
+      "file": "reused/project2/portfolio.py",
+      "source": "C:\\Users\\mac10\\finance-ai-work\\Project 2\\portfolio.py",
+      "sha256": "fb1aeb3208dfea5cdc2eb2d3b847de2770557ab6f4eb08d526de0c79de4b88a3"
+    },
+    {
+      "file": "data/prices.csv",
+      "source": "C:\\Users\\mac10\\finance-ai-work\\Project 2\\data\\prices.csv",
+      "sha256": "2c93e65a793d2ecc89f704cff078f0bdf92bf2ec3bcb03e57b0ac57214fdc9c6"
+    },
+    {
+      "file": "data/cpi-vintages.json",
+      "source": "C:\\Users\\mac10\\finance-ai-work\\Project 2\\data\\cpi-vintages.json",
+      "sha256": "38fdcd3fabeb45924ee0d8dc34ecf331c56bbb185640917ba5eff340e6476c78"
+    },
+    {
+      "file": "data/portfolio-source-ledger.json",
+      "source": "C:\\Users\\mac10\\finance-ai-work\\Project 2\\data\\source-ledger.json",
+      "sha256": "8ecba890d40a9667fccd07138512117a5f87a8cf9a7f58053886c7cc741b82a9"
+    }
+  ]
+}
