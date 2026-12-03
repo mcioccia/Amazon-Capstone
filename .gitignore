@@ -1,0 +1,9 @@
+# AI-assisted coursework; educational, not investment advice.
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+outputs/session-*

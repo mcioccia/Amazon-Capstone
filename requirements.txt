@@ -1,0 +1,5 @@
+# OpenAI Codex assisted. Education only; not investment advice.
+streamlit==1.66.0
+pandas==3.0.6
+altair==6.3.0
+truststore==0.10.5
