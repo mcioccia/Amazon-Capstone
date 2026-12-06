@@ -1,34 +1,35 @@
-**AI use:** OpenAI Codex assisted with this schedule and build. Matt owns the analysis and final decision.
+**AI use:** OpenAI Codex helped organize this checklist. Matt owns the analysis and final decision.
 
-**Education only. Not financial or investment advice.**
+**Educational purposes only. Not financial or investment advice.**
 
-# Finish-by-Friday plan
+# Remaining work — updated December 6, 2026
 
-Matt confirmed the Brightspace deadline is **December 10, 2026** and wants to finish by **Friday, December 4, 2026**. This is the working target, not a claim that the assignment is complete.
+Brightspace deadline supplied by Matt: **December 10, 2026**. The earlier December 4 target has passed. The working sequence now is to finish validation, freeze the version used on camera and complete the submission before the deadline. No recording or submission is marked completed without evidence.
 
-| Day | Work | Evidence required |
+## Completed and preserved
+
+- Historical paper-pilot scope, monitoring policy and Pilot / Revise decision: approved December 3.
+- Actual Purdue review, original rejection, correction and Matt's exact challenge: saved December 2.
+- Matt's $200bn source check, screenshot and interpretation: saved December 3.
+- Prediction committed before the $210bn test; before/after/base-restoration results: December 6. Matt's statement about independently writing the final prediction is recorded in the authorship clarification.
+- Dashboard and committee documents updated to show the completed test. Frozen numerical engines and original experiment evidence are preserved.
+
+## Next: real partner cold run
+
+Send the repository link and nothing else. Ask the reviewer to use a fresh copy and only the README. Record their name/date, commit or download, commands, first failure or no failure, elapsed time, result location, a control changed and what happened. Save the real observations in `docs/validation-and-ai-use.md`. Fix any actual failure and retain the rerun. Automated app tests are separate evidence.
+
+## Before recording
+
+Matt reviews the final decision memo and the approximately 800-word launch-post draft. Resolve any disagreement about the conclusions. Freeze the code and record against that version. Do not change calculation assumptions or describe uncompleted checks as completed just to finish the package.
+
+| Video | Maximum length | Focus |
 | --- | --- | --- |
-| Wednesday, December 2 | Build the integrated prototype, reproduce both engines, show the cash-pressure link, connect Purdue access | Working app, saved output, automated checks, access status |
-| Thursday, December 3 | Set the final historical/current scope; approve the monitoring rule; run and challenge the AI; check a material source; lock a fresh prediction before its run; obtain a cold run | Actual AI record, human validation, source check, immutable GitHub prediction then result, partner observations |
-| Friday, December 4 | Freeze calculations and thesis; finish memo and launch-post draft; record all three videos; correct transcripts and captions; check links and submit | Final repository, Markdown attachments, public/unlisted YouTube links, face visible, accessible manifest |
+| 1 | 6:00 | How the system was built with AI; reused work, repairs and actual challenge |
+| 2 | 10:00 | Technical overview; linked calculations, material shared input, guards, validation and limits |
+| 3 | 8:00 | Committee recommendation; open with the system running live, show the two-part decision and reversal conditions |
 
-The Friday target is achievable only if the personal reviews, access and recordings are completed promptly. If an item is missing, record it honestly and use the remaining time before December 10 to finish it.
+Every video opens with the AI/ownership statement and education/not-investment-advice statement. Keep Matt's face visible. Upload Public or Unlisted to YouTube, correct transcripts to what was actually said, enable captions and test access while logged out. Record URLs, durations and timestamp indices in the manifest.
 
-## Your next action
+## Final hand-in
 
-Purdue access, the actual AI run, the correction record and Matt's exact review note are complete and saved in [the AI review record](ai-review-challenge.md). Matt approved the historical paper-pilot scope, monitoring rule and **Pilot / Revise before decision use** recommendation on December 3. His [source-check paragraph and screenshot](independent-source-check.md) are now saved. The public [Amazon-Capstone repository](https://github.com/mcioccia/Amazon-Capstone) was created December 3. Next, write and lock a fresh prediction before its experiment.
-
-The approved policy requires extra review when a candidate holds the designated QQQ, ONEQ or VUG monitoring sleeve and Amazon's modeled operating cash flow does not cover its cash capex, additional borrowing is modeled, or the AI evidence concern remains unresolved. These funds are a monitoring proxy; measured Amazon holdings are not loaded. Matt approved this for the historical paper pilot; the system remains subject to revision before real decision use.
-
-Use the capstone repository to commit and push the prediction before its experiment. The initial repository upload is a baseline, not a completed Locked Changed-Input Record. Do not run its chosen changed input until that pre-run record is locked. Existing development probes and Project 2 experiments cannot serve as a new unseen capstone prediction.
-
-## Work you must personally supply
-
-- Decide whether the monitoring rule and two-part recommendation represent your view — approved December 3; retain the decision record.
-- Read a load-bearing source yourself and explain its implication — amount comparison, screenshot and exact interpretation recorded December 3; assistance and scope are disclosed.
-- Challenge an actual AI output and record what you accepted or corrected — completed and saved December 2; retain the original and revised outputs.
-- Write a fresh prediction before running its changed-input experiment; commit and push it first.
-- Obtain a real clean-start reproduction record.
-- Record the three final videos with face visible and correct transcripts of what you actually say.
-
-Existing Project 2 work can be cited as reused evidence. It cannot be relabeled as a new capstone prediction or cold run.
+Check every manifest link, record the final repository commit, and attach the same decision memo, validation record and launch-post Markdown files to Brightspace. The launch post is a draft; public posting is optional. No new prediction is requested here merely because the earlier assistance is disclosed: keep the original record and Matt's authorship clarification visible.
