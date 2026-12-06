@@ -1,0 +1,32 @@
+{
+  "disclosure": "OpenAI Codex assisted; Matt owns the analysis and decision. Educational purposes only; not financial or investment advice.",
+  "run_utc": "2026-12-06T22:17:39.211321+00:00",
+  "scope": "Automated Streamlit interactions; not a partner cold run or human visual inspection.",
+  "passed": true,
+  "checks": [
+    {
+      "check": "All seven views render on initial load without an app exception or object dump",
+      "passed": true
+    },
+    {
+      "check": "Base review loads from the actual archive and base coverage matches",
+      "passed": true
+    },
+    {
+      "check": "Test button restores all held-fixed inputs, reproduces coverage and rejects stale AI review",
+      "passed": true
+    },
+    {
+      "check": "2027 cash bridge and balance sheet drill-down render",
+      "passed": true
+    },
+    {
+      "check": "Infeasible live mandate stays infeasible; saved experiment remains unchanged",
+      "passed": true
+    },
+    {
+      "check": "Base restore returns independent controls, numbers and archived AI acceptance",
+      "passed": true
+    }
+  ]
+}
