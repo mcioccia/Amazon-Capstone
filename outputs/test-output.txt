@@ -32,6 +32,12 @@ test_models_are_real_nonempty_ids_deduplicated (test_purdue_connection.PurdueCon
 test_redirect_handler_never_returns_request_carrying_credentials (test_purdue_connection.PurdueConnectionTests.test_redirect_handler_never_returns_request_carrying_credentials) ... ok
 test_timeouts_are_distinct_and_secret_safe (test_purdue_connection.PurdueConnectionTests.test_timeouts_are_distinct_and_secret_safe) ... ok
 test_tls_context_requires_certificate_and_hostname_verification (test_purdue_connection.PurdueConnectionTests.test_tls_context_requires_certificate_and_hostname_verification) ... ok
+test_archive_chronology_checks_and_restoration_are_preserved (test_reporting.ReportingTests.test_archive_chronology_checks_and_restoration_are_preserved) ... ok
+test_case_label_compares_all_independent_inputs (test_reporting.ReportingTests.test_case_label_compares_all_independent_inputs) ... ok
+test_export_does_not_confuse_prediction_and_result (test_reporting.ReportingTests.test_export_does_not_confuse_prediction_and_result) ... ok
+test_live_model_matches_frozen_base_and_test_with_original_ai_guard (test_reporting.ReportingTests.test_live_model_matches_frozen_base_and_test_with_original_ai_guard) ... ok
+test_presentation_only_updates_administrative_status (test_reporting.ReportingTests.test_presentation_only_updates_administrative_status) ... ok
+test_tampered_archive_is_not_presented_as_verified (test_reporting.ReportingTests.test_tampered_archive_is_not_presented_as_verified) ... ok
 test_ai_guard_rejects_copied_template_even_with_valid_citations (test_system.IntegratedTests.test_ai_guard_rejects_copied_template_even_with_valid_citations) ... ok
 test_ai_guard_rejects_multiple_assessments_and_single_claim (test_system.IntegratedTests.test_ai_guard_rejects_multiple_assessments_and_single_claim) ... ok
 test_ai_guard_valid_fixture_not_live_evidence (test_system.IntegratedTests.test_ai_guard_valid_fixture_not_live_evidence) ... ok
@@ -53,6 +59,6 @@ test_saved_portfolio_reproduces (test_system.IntegratedTests.test_saved_portfoli
 test_shared_input_changes_real_gate (test_system.IntegratedTests.test_shared_input_changes_real_gate) ... ok
 
 ----------------------------------------------------------------------
-Ran 52 tests in 4.913s
+Ran 58 tests in 4.552s
 
 OK
