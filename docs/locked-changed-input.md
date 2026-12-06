@@ -1,12 +1,12 @@
-**AI use:** OpenAI Codex prepared the form and the earlier forecast proposal. Matt supplied the revised wording below on December 6, 2026; Codex corrected spelling only and applied Matt's explicit clarification of 0.79x. The draft remains AI-assisted and is not represented as an independently authored, AI-off prediction. Matt owns the analysis and final decision.
+**AI use:** OpenAI Codex prepared the form and the earlier forecast proposal. Matt supplied the revised wording below on December 6, 2026; Codex corrected spelling only and applied Matt's explicit clarification of 0.79x. Matt subsequently clarified that he wrote the final prediction independently with AI off; see the dated [authorship clarification](prediction-authorship-clarification.md). Earlier AI preparation and editing are disclosed separately from his statement about the final prediction. Matt owns the analysis and final decision.
 
 **Educational purposes only. Not financial or investment advice.**
 
 # Fresh capstone Locked Changed-Input Record
 
-**Status: Assisted prediction committed and verified on GitHub before the December 6, 2026 experiment. Test, comparison and exact base restoration are complete. The AI-off authorship requirement remains unresolved.** The Project 2 record remains a separate historical artifact. The $160 billion capex development probe is already known and cannot be represented as an unseen test.
+**Status: Prediction committed and verified on GitHub before the December 6, 2026 experiment. Test, comparison and exact base restoration are complete. Matt states that the final prediction was his independently written AI-off prediction; his post-run clarification and the prior assistance are recorded separately below.** The Project 2 record remains a separate historical artifact. The $160 billion capex development probe is already known and cannot be represented as an unseen test.
 
-## Before the run — AI-assisted Amazon prediction draft
+## Before the run — Matt's final Amazon prediction
 
 **Drafting note:** The baseline figures come from saved model output. The active forecast is Matt's revised text below. At the pre-run commit the changed-input model had not been executed; results are now recorded below. The range is a judgment, not a statistical confidence interval. Earlier assistant wording is retained at the end for history and is superseded by Matt's latest text.
 
@@ -30,7 +30,7 @@ I think that a small amount of extra borrowing may became necessary especially i
 
 I want to keep the real funding on hold. My system decision would remain revised before the decision use. Which i expect the portfolio weights and mandate verdict to stay the same because of its independent assumption. While the combined decision still require review of Amazon cash pressure.
 
-**Editing record — outside Matt's wording:** Received and saved December 6, 2026. Only spelling was corrected, plus the ambiguous number `.78\9x` was changed to `0.79x` after Matt explicitly confirmed it. Matt's central prediction remains `.77x`, with a range of `.77x` to `0.81x`; the rough arithmetic in his explanation is a separate figure. Grammar, phrasing and the words “opening cash flow” are retained as supplied. This text revises an AI-assisted proposal; no independent AI-off authorship is claimed.
+**Editing record — outside Matt's wording:** Received and saved December 6, 2026. Only spelling was corrected, plus the ambiguous number `.78\9x` was changed to `0.79x` after Matt explicitly confirmed it. Matt's central prediction remains `.77x`, with a range of `.77x` to `0.81x`; the rough arithmetic in his explanation is a separate figure. Grammar, phrasing and the words “opening cash flow” are retained as supplied. An earlier assistant proposal is retained below. Matt's later clarification about independently writing the final prediction is recorded in the [authorship note](prediction-authorship-clarification.md).
 
 ### Reproducible test settings
 
@@ -44,12 +44,12 @@ I want to keep the real funding on hold. My system decision would remain revised
 
 - AI-assisted draft prepared: December 6, 2026, before any execution of this selected scenario.
 - Matt's revised wording received: December 6, 2026; the explanatory arithmetic was explicitly clarified to 0.79x.
-- Independent AI-off authorship: not established; this draft is AI-assisted.
+- Final-prediction authorship: Matt states he wrote it independently with AI off. This clarification was received December 6, 2026 after the test; it is not represented as a statement included in the pre-run commit. Earlier AI preparation and spelling assistance remain disclosed.
 - GitHub commit proving the prediction came first: [213c92e](https://github.com/mcioccia/Amazon-Capstone/commit/213c92e80136565b0fe0437adb4261401ab47ba1); [immutable prediction](https://github.com/mcioccia/Amazon-Capstone/blob/213c92e80136565b0fe0437adb4261401ab47ba1/docs/locked-changed-input.md).
 - Pre-run preparation timestamp (UTC): 2026-12-06T21:10:45.846428+00:00
-- Execution order authorized by Matt: commit and verify on GitHub first; only then run and compare. No claim of AI-off authorship is made.
+- Execution order authorized by Matt: commit and verify on GitHub first; only then run and compare. The public commit verifies this order; the authorship statement is Matt's own clarification.
 
-**Stop here. Review the draft and its authorship limitation, then commit and push the chosen record before running the selected scenario. An assisted record can demonstrate chronology but does not fulfill the AI-off authorship requirement.**
+**Pre-run checkpoint completed:** the prediction was committed and verified before execution. The immutable commit and the archived prediction retain the wording present at that time. The dated authorship clarification supplements that record without rewriting it.
 
 ## After the run — December 6, 2026
 
@@ -65,7 +65,7 @@ I want to keep the real funding on hold. My system decision would remain revised
 - All **29 accounting/funding checks** pass in each run; all cash floors and experiment invariants pass. Restored base matches exactly. The stale AI review is correctly rejected for changed inputs and accepted again on restoration; no new AI call was made.
 - Engine action remains **paper pilot; defer real funding**, and system verdict remains **REVISE before decision use**. The combined gate remains **REVIEW REQUIRED** with an additional borrowing reason. These are model outputs and the comparison with Matt's pre-run position, not a fabricated new post-run endorsement.
 - Result and reproduction commit: [334b5c8](https://github.com/mcioccia/Amazon-Capstone/commit/334b5c8a75672aa7adeb9d79654010b1232c9d85); [immutable result comparison](https://github.com/mcioccia/Amazon-Capstone/blob/334b5c8a75672aa7adeb9d79654010b1232c9d85/outputs/capex-210bn-2026-12-06/comparison.md).
-- Authorship limitation: this prediction was AI-assisted. The public commit proves ordering but does not satisfy the independently written AI-off requirement.
+- Authorship clarification: Matt states that he wrote the final prediction independently with AI off. The [dated note](prediction-authorship-clarification.md) records his exact statement and distinguishes earlier AI assistance from his final authorship. The original commit, archived prediction, runner metadata and results remain unchanged; the assistant's earlier categorical authorship label is not independent evidence of how Matt wrote his text.
 
 ## Spelling-corrected draft supplied December 3, 2026
 
