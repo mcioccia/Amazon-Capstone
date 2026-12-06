@@ -1,0 +1,742 @@
+{
+  "disclosure": "OpenAI Codex assisted with code and documentation; the analyst owns the analysis and decision. Education only; not investment advice.",
+  "mode": "HISTORICAL REHEARSAL; NOT A CURRENT TRADE AUTHORIZATION",
+  "monitor_snapshot": "2026-10-30",
+  "corporate_information_cutoff": "2026-02-06",
+  "portfolio_price_end": "2026-09-30",
+  "company_inputs": {
+    "capex_2026": 200000.0,
+    "aws_growth": 0.24,
+    "aws_predep_margin": 0.59
+  },
+  "portfolio_settings": {
+    "target": 7.49,
+    "reserve": 3.0,
+    "window": 59,
+    "cost_bp": 10.0,
+    "qqq_shift": 0.0,
+    "lag": 0,
+    "vol_limit": 10.0
+  },
+  "company": {
+    "valid": true,
+    "notice": "AI-assisted coursework draft. Educational purposes only; not investment advice.",
+    "assumptions": {
+      "retail_growth": 0.095,
+      "international_growth": 0.1,
+      "aws_growth": 0.24,
+      "na_predep_margin": 0.115,
+      "intl_predep_margin": 0.065,
+      "aws_predep_margin": 0.59,
+      "capex_2026": 200000.0,
+      "capex_path": [
+        1,
+        0.95,
+        0.9,
+        0.88,
+        0.87
+      ],
+      "capacity_elasticity": 0.65,
+      "asset_life": 6,
+      "legacy_da_decay": 0.85,
+      "sbc_ratio": 0.0271549026,
+      "tax_rate": 0.21,
+      "debt_cost": 0.05,
+      "cash_floor": 25000,
+      "borrowing_ceiling": 250000,
+      "finance_lease_additions": 3000,
+      "finance_lease_principal": 1600,
+      "financing_principal": 358,
+      "debt_maturities": [
+        2752,
+        8832,
+        4752,
+        3000,
+        4500
+      ],
+      "wacc": 0.1,
+      "terminal_growth": 0.03,
+      "terminal_roic": 0.15,
+      "diluted_shares": 10905.92087,
+      "investment_realization": 0.75,
+      "investment_tax": 0.21
+    },
+    "opening_balance_sheet": {
+      "cash": 86810,
+      "securities": 36219,
+      "inventory": 38325,
+      "receivables": 67729,
+      "ppe": 357025,
+      "rou": 86054,
+      "goodwill": 23273,
+      "other_assets": 122607,
+      "trade_payables": 94909,
+      "capex_payable": 27000,
+      "operating_accruals": 57760,
+      "unearned": 20576,
+      "operating_leases": 89252,
+      "debt": 68851,
+      "finance_leases": 12286,
+      "financing_obligations": 8158,
+      "other_liabilities": 28185,
+      "equity": 411065
+    },
+    "years": [
+      {
+        "year": 2026,
+        "revenue": 804506.375,
+        "segment_sales": [
+          466803.975,
+          178083.40000000002,
+          159619.0
+        ],
+        "segment_predep_income": [
+          53682.457125,
+          11575.421000000002,
+          94175.20999999999
+        ],
+        "predep_income": 159433.088125,
+        "depreciation": 58847.20769158702,
+        "ebit": 100585.880433413,
+        "interest": 4096.856000000001,
+        "pretax": 96489.024433413,
+        "taxes": 20262.695131016728,
+        "net_income": 76226.32930239628,
+        "sbc": 21846.292254204076,
+        "capex": 200000.0,
+        "finance_lease_additions": 3366.4922990442496,
+        "investment": 203366.49229904424,
+        "change_nwc": -8208.328021694062,
+        "nopat": 79462.84554239627,
+        "fcff": -56848.111043366895,
+        "cfo": 165128.15726988143,
+        "cfi": -200000.0,
+        "cff": -4710,
+        "borrowing": 0,
+        "debt_repaid": 2752,
+        "lease_principal": 1600,
+        "financing_principal": 358,
+        "balance_sheet": {
+          "cash": 47228.15726988143,
+          "securities": 36219,
+          "inventory": 43006.9391202903,
+          "receivables": 76003.05230732268,
+          "ppe": 501544.28460745723,
+          "rou": 96957.3902247658,
+          "goodwill": 23273,
+          "other_assets": 122607,
+          "trade_payables": 106503.47253666358,
+          "capex_payable": 27000,
+          "operating_accruals": 64816.19839759863,
+          "unearned": 23089.64851504483,
+          "operating_leases": 100155.3902247658,
+          "debt": 66099,
+          "finance_leases": 14052.49229904425,
+          "financing_obligations": 7800,
+          "other_liabilities": 28185,
+          "equity": 509137.6215566003
+        }
+      },
+      {
+        "year": 2027,
+        "revenue": 898552.8357500001,
+        "segment_sales": [
+          508816.33275,
+          195001.32300000003,
+          194735.18
+        ],
+        "segment_predep_income": [
+          59531.51093175,
+          13065.088641000002,
+          114893.75619999999
+        ],
+        "predep_income": 187490.35577275,
+        "depreciation": 85656.08487060112,
+        "ebit": 101834.27090214887,
+        "interest": 4008.9347381675047,
+        "pretax": 97825.33616398137,
+        "taxes": 20543.320594436085,
+        "net_income": 77282.01556954528,
+        "sbc": 24400.11473574505,
+        "capex": 190000.0,
+        "finance_lease_additions": 3760.0338491248726,
+        "investment": 193760.03384912488,
+        "change_nwc": -8814.15009715571,
+        "nopat": 80449.07401269762,
+        "fcff": -18840.724868670426,
+        "cfo": 196152.36527304715,
+        "cfi": -190000.0,
+        "cff": -10790,
+        "borrowing": 0,
+        "debt_repaid": 8832,
+        "lease_principal": 1600,
+        "financing_principal": 358,
+        "balance_sheet": {
+          "cash": 42590.52254292858,
+          "securities": 36219,
+          "inventory": 48034.432422570244,
+          "receivables": 84887.77752245951,
+          "ppe": 609648.2335859811,
+          "rou": 108665.5137006977,
+          "goodwill": 23273,
+          "other_assets": 122607,
+          "trade_payables": 118953.68419553085,
+          "capex_payable": 27000,
+          "operating_accruals": 72393.18504181755,
+          "unearned": 25788.81882653113,
+          "operating_leases": 111863.5137006977,
+          "debt": 57267,
+          "finance_leases": 16212.526148169123,
+          "financing_obligations": 7442,
+          "other_liabilities": 28185,
+          "equity": 610819.7518618907
+        }
+      },
+      {
+        "year": 2028,
+        "revenue": 998299.37910375,
+        "segment_sales": [
+          552065.72103375,
+          212551.44207000005,
+          233682.216
+        ],
+        "segment_predep_income": [
+          65695.82080301625,
+          14666.049502830005,
+          137872.50744
+        ],
+        "predep_income": 218234.37774584623,
+        "depreciation": 111808.62332848522,
+        "ebit": 106425.75441736101,
+        "interest": 3630.393889037751,
+        "pretax": 102795.36052832326,
+        "taxes": 21587.025710947884,
+        "net_income": 81208.33481737538,
+        "sbc": 27108.722405202807,
+        "capex": 180000.0,
+        "finance_lease_additions": 4177.427645484388,
+        "investment": 184177.4276454844,
+        "change_nwc": -9348.36885706408,
+        "nopat": 84076.34598971519,
+        "fcff": 21055.910529780114,
+        "cfo": 229474.04940812747,
+        "cfi": -180000.0,
+        "cff": -6710,
+        "borrowing": 0,
+        "debt_repaid": 4752,
+        "lease_principal": 1600,
+        "financing_principal": 358,
+        "balance_sheet": {
+          "cash": 85354.57195105602,
+          "securities": 36219,
+          "inventory": 53366.63817106306,
+          "receivables": 94310.9990003374,
+          "ppe": 682017.0379029802,
+          "rou": 121083.25740492421,
+          "goodwill": 23273,
+          "other_assets": 122607,
+          "trade_payables": 132158.49346842594,
+          "capex_payable": 27000,
+          "operating_accruals": 80429.40693439277,
+          "unearned": 28651.583744495594,
+          "operating_leases": 124281.25740492421,
+          "debt": 52515,
+          "finance_leases": 18789.953793653513,
+          "financing_obligations": 7084,
+          "other_liabilities": 28185,
+          "equity": 719136.8090844689
+        }
+      },
+      {
+        "year": 2029,
+        "revenue": 1102594.3082424002,
+        "segment_sales": [
+          596230.97871645,
+          230618.31464595004,
+          275745.01488
+        ],
+        "segment_predep_income": [
+          72143.94842469046,
+          16373.900339862455,
+          162689.5587792
+        ],
+        "predep_income": 251207.4075437529,
+        "depreciation": 137666.9843291211,
+        "ebit": 113540.4232146318,
+        "interest": 3470.0444289842194,
+        "pretax": 110070.37878564758,
+        "taxes": 23114.77954498599,
+        "net_income": 86955.5992406616,
+        "sbc": 29940.841047636754,
+        "capex": 176000.0,
+        "finance_lease_additions": 4613.8543621460585,
+        "investment": 180613.85436214606,
+        "change_nwc": -9774.649173071375,
+        "nopat": 89696.93433955911,
+        "fcff": 56524.71347960553,
+        "cfo": 264338.07379049086,
+        "cfi": -176000.0,
+        "cff": -4958,
+        "borrowing": 0,
+        "debt_repaid": 3000,
+        "lease_principal": 1600,
+        "financing_principal": 358,
+        "balance_sheet": {
+          "cash": 168734.64574154688,
+          "securities": 36219,
+          "inventory": 58941.98947641589,
+          "receivables": 104163.91403126346,
+          "ppe": 724963.9079360053,
+          "rou": 134067.2431767533,
+          "goodwill": 23273,
+          "other_assets": 122607,
+          "trade_payables": 145965.43455230672,
+          "capex_payable": 27000,
+          "operating_accruals": 88832.0759858521,
+          "unearned": 31644.889118505762,
+          "operating_leases": 137265.2431767533,
+          "debt": 49515,
+          "finance_leases": 21803.808155799572,
+          "financing_obligations": 6726,
+          "other_liabilities": 28185,
+          "equity": 836033.2493727672
+        }
+      },
+      {
+        "year": 2030,
+        "revenue": 1209880.2991986098,
+        "segment_sales": [
+          640948.3021201838,
+          249067.77981762605,
+          319864.21726079995
+        ],
+        "segment_predep_income": [
+          78836.64116078262,
+          18181.947926686706,
+          188719.88818387195
+        ],
+        "predep_income": 285738.47727134125,
+        "depreciation": 163780.26301000788,
+        "ebit": 121958.21426133337,
+        "interest": 3412.1334772971854,
+        "pretax": 118546.08078403618,
+        "taxes": 24894.6769646476,
+        "net_income": 93651.40381938858,
+        "sbc": 32854.1816823971,
+        "capex": 174000.0,
+        "finance_lease_additions": 5062.797308495502,
+        "investment": 179062.7973084955,
+        "change_nwc": -10054.975169388563,
+        "nopat": 96346.98926645337,
+        "fcff": 91119.43013735431,
+        "cfo": 300340.8236811821,
+        "cfi": -174000.0,
+        "cff": -6458,
+        "borrowing": 0,
+        "debt_repaid": 4500,
+        "lease_principal": 1600,
+        "financing_principal": 358,
+        "balance_sheet": {
+          "cash": 288617.469422729,
+          "securities": 36219,
+          "inventory": 64677.23561603004,
+          "receivables": 114299.39963569728,
+          "ppe": 740246.4422344929,
+          "rou": 147423.59512594683,
+          "goodwill": 23273,
+          "other_assets": 122607,
+          "trade_payables": 160168.34325066654,
+          "capex_payable": 27000,
+          "operating_accruals": 97475.72417956674,
+          "unearned": 34724.03913986782,
+          "operating_leases": 150621.59512594683,
+          "debt": 45015,
+          "finance_leases": 25266.605464295073,
+          "financing_obligations": 6368,
+          "other_liabilities": 28185,
+          "equity": 962538.8348745529
+        }
+      }
+    ],
+    "checks": [
+      {
+        "name": "Historical balance sheet matches filing",
+        "residual": 0,
+        "passed": true
+      },
+      {
+        "name": "Historical assets match filing",
+        "residual": 0,
+        "passed": true
+      },
+      {
+        "name": "Segment revenue reconciles",
+        "residual": 0,
+        "passed": true
+      },
+      {
+        "name": "Segment EBIT reconciles",
+        "residual": 0,
+        "passed": true
+      },
+      {
+        "name": "2026 Balance sheet",
+        "residual": 0.0,
+        "passed": true
+      },
+      {
+        "name": "2026 Cash flow to cash",
+        "residual": 0.0,
+        "passed": true
+      },
+      {
+        "name": "2026 FCFF to CFO bridge",
+        "residual": 0.0,
+        "passed": true
+      },
+      {
+        "name": "2026 funding ceiling",
+        "residual": 0,
+        "passed": true
+      },
+      {
+        "name": "2026 nonnegative asset and cash-cost balances",
+        "residual": null,
+        "passed": true
+      },
+      {
+        "name": "2027 Balance sheet",
+        "residual": 1.1641532182693481e-10,
+        "passed": true
+      },
+      {
+        "name": "2027 Cash flow to cash",
+        "residual": 0.0,
+        "passed": true
+      },
+      {
+        "name": "2027 FCFF to CFO bridge",
+        "residual": 2.9103830456733704e-11,
+        "passed": true
+      },
+      {
+        "name": "2027 funding ceiling",
+        "residual": 0,
+        "passed": true
+      },
+      {
+        "name": "2027 nonnegative asset and cash-cost balances",
+        "residual": null,
+        "passed": true
+      },
+      {
+        "name": "2028 Balance sheet",
+        "residual": -1.1641532182693481e-10,
+        "passed": true
+      },
+      {
+        "name": "2028 Cash flow to cash",
+        "residual": -2.9103830456733704e-11,
+        "passed": true
+      },
+      {
+        "name": "2028 FCFF to CFO bridge",
+        "residual": 2.9103830456733704e-11,
+        "passed": true
+      },
+      {
+        "name": "2028 funding ceiling",
+        "residual": 0,
+        "passed": true
+      },
+      {
+        "name": "2028 nonnegative asset and cash-cost balances",
+        "residual": null,
+        "passed": true
+      },
+      {
+        "name": "2029 Balance sheet",
+        "residual": 1.1641532182693481e-10,
+        "passed": true
+      },
+      {
+        "name": "2029 Cash flow to cash",
+        "residual": 0.0,
+        "passed": true
+      },
+      {
+        "name": "2029 FCFF to CFO bridge",
+        "residual": -8.731149137020111e-11,
+        "passed": true
+      },
+      {
+        "name": "2029 funding ceiling",
+        "residual": 0,
+        "passed": true
+      },
+      {
+        "name": "2029 nonnegative asset and cash-cost balances",
+        "residual": null,
+        "passed": true
+      },
+      {
+        "name": "2030 Balance sheet",
+        "residual": 0.0,
+        "passed": true
+      },
+      {
+        "name": "2030 Cash flow to cash",
+        "residual": 0.0,
+        "passed": true
+      },
+      {
+        "name": "2030 FCFF to CFO bridge",
+        "residual": 1.4551915228366852e-11,
+        "passed": true
+      },
+      {
+        "name": "2030 funding ceiling",
+        "residual": 0,
+        "passed": true
+      },
+      {
+        "name": "2030 nonnegative asset and cash-cost balances",
+        "residual": null,
+        "passed": true
+      }
+    ],
+    "value": null,
+    "scope": "Operating scenario only; no valuation computed."
+  },
+  "company_metrics": {
+    "unit": "USD millions, except coverage (times)",
+    "valid": true,
+    "first_year": 2026,
+    "cash_capex": 200000.0,
+    "operating_cash_flow": 165128.15726988143,
+    "cash_after_capex": -34871.84273011857,
+    "cash_coverage": 0.8256407863494072,
+    "fcff": -56848.111043366895,
+    "additional_borrowing": 0,
+    "negative_cash_after_capex_years": [
+      2026
+    ],
+    "final_year_fcff": 91119.43013735431,
+    "assumptions": {
+      "capex_2026": 200000.0,
+      "aws_growth": 0.24,
+      "aws_predep_margin": 0.59
+    }
+  },
+  "portfolio": {
+    "signal": {
+      "vintage": "2026-10-28",
+      "requested": "2026-10-29",
+      "download": "2026-10-29T13:40:47.670523-04:00",
+      "cutoff": "2026-10-30",
+      "month": "2026-09-01",
+      "level": 336.298,
+      "prior_month": "2025-09-01",
+      "prior": 324.245,
+      "yoy": 3.7172508442689933,
+      "floor": 10.0,
+      "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPIAUCSL&vintage_date=2026-10-29"
+    },
+    "floor": 0.1,
+    "results": {
+      "Equal weight": {
+        "weights": {
+          "QQQ": 0.16666666666666666,
+          "ONEQ": 0.16666666666666666,
+          "VUG": 0.16666666666666666,
+          "BIL": 0.16666666666666666,
+          "IEF": 0.16666666666666666,
+          "LQD": 0.16666666666666666
+        },
+        "gross": 0.07494385949598528,
+        "net": 0.07494385949598528,
+        "risk": 0.12137798117097887,
+        "reserve": 0.16666666666666666,
+        "turnover": 0.0,
+        "cost": 0.0,
+        "verdict": "FAIL",
+        "rules": [
+          "Annual volatility above limit"
+        ]
+      },
+      "Inverse volatility": {
+        "weights": {
+          "QQQ": 0.019874140799353488,
+          "ONEQ": 0.02039463012151624,
+          "VUG": 0.02042809336222593,
+          "BIL": 0.843674759195822,
+          "IEF": 0.05366001966221258,
+          "LQD": 0.041968356858869675
+        },
+        "gross": 0.03842729763164054,
+        "net": 0.03775028953911138,
+        "risk": 0.0199906356374337,
+        "reserve": 0.843674759195822,
+        "turnover": 0.6770080925291554,
+        "cost": 0.0006770080925291554,
+        "verdict": "FAIL",
+        "rules": [
+          "First-year net return below objective"
+        ]
+      },
+      "Constrained": {
+        "weights": {
+          "QQQ": 0.15,
+          "ONEQ": 0.05,
+          "VUG": 0.15,
+          "BIL": 0.65,
+          "IEF": 0.0,
+          "LQD": 0.0
+        },
+        "gross": 0.07546367503559534,
+        "net": 0.074980341702262,
+        "risk": 0.07240552784237987,
+        "reserve": 0.65,
+        "turnover": 0.48333333333333334,
+        "cost": 0.00048333333333333334,
+        "verdict": "PASS",
+        "rules": []
+      }
+    },
+    "feasible": 655,
+    "estimate_start": "2021-11-30",
+    "estimate_end": "2026-09-30",
+    "stop": null
+  },
+  "ai_packet": {
+    "purpose": "Historical Amazon investment-payoff review for an ETF paper-pilot monitoring gate. No price target or trade instruction.",
+    "corporate": {
+      "unit": "USD millions, except coverage (times)",
+      "valid": true,
+      "first_year": 2026,
+      "cash_capex": 200000.0,
+      "operating_cash_flow": 165128.15726988143,
+      "cash_after_capex": -34871.84273011857,
+      "cash_coverage": 0.8256407863494072,
+      "fcff": -56848.111043366895,
+      "additional_borrowing": 0,
+      "negative_cash_after_capex_years": [
+        2026
+      ],
+      "final_year_fcff": 91119.43013735431,
+      "assumptions": {
+        "capex_2026": 200000.0,
+        "aws_growth": 0.24,
+        "aws_predep_margin": 0.59
+      }
+    },
+    "portfolio_settings": {
+      "target": 7.49,
+      "reserve": 3.0,
+      "window": 59,
+      "cost_bp": 10.0,
+      "qqq_shift": 0.0,
+      "lag": 0,
+      "vol_limit": 10.0
+    },
+    "lineage": {
+      "corporate_information_cutoff": "2026-02-06",
+      "portfolio_exercise_cutoff": "2026-10-30",
+      "source_sha256": {
+        "amazon-inputs.json": "31c74c98921bf789b30b4d5a945ee32d60aee8005210d7ce66196c9fc659daf9",
+        "prices.csv": "2c93e65a793d2ecc89f704cff078f0bdf92bf2ec3bcb03e57b0ac57214fdc9c6",
+        "cpi-vintages.json": "38fdcd3fabeb45924ee0d8dc34ecf331c56bbb185640917ba5eff340e6476c78",
+        "evidence.json": "51de8bde10553eb06005a540cd861bd27dbf0b74f2e32e678686f2dcfe4e6869"
+      }
+    },
+    "evidence": [
+      {
+        "id": "AMZN_OUTLOOK",
+        "published": "2026-02-05",
+        "source": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/",
+        "locator": "Andy Jassy quotation following full-year results",
+        "quote": "we expect to invest about $200 billion in capital expenditures across Amazon in 2026",
+        "context": "Management describes company-wide investment and several opportunities, including AI. This is an outlook, not a realized return or an AI-only spending disclosure. Treating the outlook as cash purchases in the model is an analyst convention."
+      },
+      {
+        "id": "AMZN_CAPACITY",
+        "published": "2026-02-06",
+        "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+        "locator": "Liquidity and Capital Resources, cash capital expenditures paragraph, page 23",
+        "quote": "both of which we expect to increase in 2026",
+        "context": "The two categories are technology infrastructure and fulfillment capacity. Much of the infrastructure supports AWS. Neither AWS revenue nor consolidated capital spending isolates AI economics."
+      },
+      {
+        "id": "AMZN_UNCERTAINTY",
+        "published": "2026-02-06",
+        "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+        "locator": "Liquidity and Capital Resources, liquidity outlook, page 23",
+        "quote": "any projections of future cash needs and cash flows are subject to substantial uncertainty",
+        "context": "Management expects liquidity sources to cover anticipated needs. That does not establish the payoff or funding availability assumed in a scenario."
+      }
+    ],
+    "boundaries": [
+      "Company-wide spending is not disclosed AI-only spending.",
+      "Do not infer an ETF return from Amazon revenue, capex or cash flow.",
+      "Fund-level Amazon holdings are not loaded; concentration cannot be quantified.",
+      "The data is historical; this is not a current trading authorization."
+    ]
+  },
+  "ai_guard_errors": [],
+  "gate": {
+    "eligible_for_committee_review_only": false,
+    "new_allocation_status": "REVIEW REQUIRED",
+    "reasons": [
+      "Forecast first-year operating cash flow does not cover cash capital spending.",
+      "Evidence review is pending or raises a concern requiring committee review."
+    ],
+    "rules": [
+      {
+        "check": "Shared units",
+        "status": "PASS",
+        "observed": "USD millions, except coverage (times)",
+        "boundary": "USD millions; coverage in times"
+      },
+      {
+        "check": "Linked accounting",
+        "status": "PASS",
+        "observed": "Valid",
+        "boundary": "Every accounting and funding check passes"
+      },
+      {
+        "check": "Operating cash-flow coverage",
+        "status": "REVIEW",
+        "observed": "0.826x",
+        "boundary": "At least 1.000x when monitored equity is held"
+      },
+      {
+        "check": "Additional borrowing",
+        "status": "PASS",
+        "observed": "USD 0.000 million",
+        "boundary": "No modeled new borrowing when monitored equity is held"
+      },
+      {
+        "check": "Portfolio mandate",
+        "status": "PASS",
+        "observed": "PASS",
+        "boundary": "Return, risk and reserve rules pass"
+      },
+      {
+        "check": "AI evidence challenge",
+        "status": "REVIEW",
+        "observed": "insufficient_evidence",
+        "boundary": "Valid review with no unresolved concern when monitored equity is held"
+      }
+    ],
+    "monitored_equity_share": 0.35,
+    "scope": "QQQ, ONEQ and VUG are a proposed growth-equity monitoring proxy, not measured Amazon exposure."
+  },
+  "investment_action": "Pilot the monitoring workflow on paper; defer new money pending review.",
+  "system_decision": "REVISE before decision use",
+  "system_blockers": [
+    "Review policy is a proposed design, not yet student-approved.",
+    "Refresh or explicitly approve the historical corporate and market snapshots; they are not current.",
+    "Complete a fresh locked prediction and independent capstone reproduction.",
+    "Resolve or explicitly disposition the AI evidence concern with the committee."
+  ]
+}

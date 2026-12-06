@@ -1,0 +1,59 @@
+{
+  "disclosure": "OpenAI Codex assisted with this experiment and comparison. Matt owns the decision. Educational purposes only; not financial or investment advice.",
+  "authorship": "AI-assisted prediction; chronology does not establish AI-off authorship.",
+  "prediction_commit": "213c92e80136565b0fe0437adb4261401ab47ba1",
+  "prediction_commit_url": "https://github.com/mcioccia/Amazon-Capstone/commit/213c92e80136565b0fe0437adb4261401ab47ba1",
+  "prediction_commit_time": "2026-12-06T16:11:39-05:00",
+  "prediction_sha256": "66b2235b3d16f68cd3df55fb82d137b162d1d98307cc3ec05c9f249ef7a1b2b1",
+  "started_utc": "2026-12-06T21:14:30.936201+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "command": "python run_capex_test.py --output-dir outputs/capex-210bn-2026-12-06",
+  "source_sha256": {
+    "monitor.py": "2ff79e706dc5924e30cfe3290cd321071f8d1922e8e30386a864cd0708721a09",
+    "corporate.py": "658e48ca7a854a3f1ba4ff679140770ddd35f30af98a115273c11cb688660805",
+    "allocation.py": "b4c9be35d91d45afb3032e2fbe6e231ee5b30730e1d2fb481a84cced9c071c0c",
+    "portfolio.py": "fb1aeb3208dfea5cdc2eb2d3b847de2770557ab6f4eb08d526de0c79de4b88a3",
+    "ai_review.py": "662d22f54a4e01af7ed6a7e5aba28f1bbf06f64fa719ec08e5dfb3bfa8e651db",
+    "data/amazon-inputs.json": "31c74c98921bf789b30b4d5a945ee32d60aee8005210d7ce66196c9fc659daf9",
+    "data/cpi-vintages.json": "38fdcd3fabeb45924ee0d8dc34ecf331c56bbb185640917ba5eff340e6476c78",
+    "data/evidence.json": "51de8bde10553eb06005a540cd861bd27dbf0b74f2e32e678686f2dcfe4e6869",
+    "data/portfolio-source-ledger.json": "8ecba890d40a9667fccd07138512117a5f87a8cf9a7f58053886c7cc741b82a9",
+    "data/prices.csv": "2c93e65a793d2ecc89f704cff078f0bdf92bf2ec3bcb03e57b0ac57214fdc9c6",
+    "data/reuse-ledger.json": "c8f1a5b8cb73a101fb3cf015a69866fcf06b668abfdc0f90d25655f0d03a1039",
+    "outputs/ai-review-completed-2026-12-02.json": "a4312b0398b1cfc6948b9f192876096bafbea64c1e0ae2c43a7cab70e30d4711",
+    "outputs/base-result.json": "b916a17e81c04998dddfc2cf6d99dc12454f691ba04467bd3650fa0cda59cbbe"
+  },
+  "source_bytes_match_prediction_commit": {
+    "monitor.py": true,
+    "corporate.py": true,
+    "allocation.py": true,
+    "portfolio.py": true,
+    "ai_review.py": true,
+    "data/amazon-inputs.json": true,
+    "data/cpi-vintages.json": true,
+    "data/evidence.json": true,
+    "data/portfolio-source-ledger.json": true,
+    "data/prices.csv": true,
+    "data/reuse-ledger.json": true,
+    "outputs/ai-review-completed-2026-12-02.json": true,
+    "outputs/base-result.json": true
+  },
+  "new_ai_calls": 0,
+  "review_handling": "Same archived completed review; unchanged guards applied separately to each input packet.",
+  "finished_utc": "2026-12-06T21:14:32.705623+00:00",
+  "runs": {
+    "before": {
+      "started_utc": "2026-12-06T21:14:31.663239+00:00",
+      "finished_utc": "2026-12-06T21:14:32.026535+00:00"
+    },
+    "after": {
+      "started_utc": "2026-12-06T21:14:32.028905+00:00",
+      "finished_utc": "2026-12-06T21:14:32.362326+00:00"
+    },
+    "restored-base": {
+      "started_utc": "2026-12-06T21:14:32.362326+00:00",
+      "finished_utc": "2026-12-06T21:14:32.699566+00:00"
+    }
+  },
+  "success": true
+}

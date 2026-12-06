@@ -1,0 +1,273 @@
+OpenAI Codex assisted with this experiment and comparison. Matt owns the decision. Educational purposes only; not financial or investment advice.
+Running before
+Running after
+Running restored-base
+{
+  "disclosure": "OpenAI Codex assisted with this experiment and comparison. Matt owns the decision. Educational purposes only; not financial or investment advice.",
+  "units": "USD millions except cash_coverage in times; signed changes are after minus before.",
+  "company": {
+    "operating_cash_flow": {
+      "before": 165128.15726988143,
+      "after": 165303.15726988143,
+      "change": 175.0
+    },
+    "cash_capex": {
+      "before": 200000.0,
+      "after": 210000.0,
+      "change": 10000.0
+    },
+    "cash_after_capex": {
+      "before": -34871.84273011857,
+      "after": -44696.84273011857,
+      "change": -9825.0
+    },
+    "cash_coverage": {
+      "before": 0.8256407863494072,
+      "after": 0.7871578917613401,
+      "change": -0.038482894588067085
+    },
+    "fcff": {
+      "before": -56848.111043366895,
+      "after": -66673.1110433669,
+      "change": -9825.0
+    },
+    "additional_borrowing": {
+      "before": 0,
+      "after": 1218.2274570714217,
+      "change": 1218.2274570714217
+    },
+    "final_year_fcff": {
+      "before": 91119.43013735431,
+      "after": 83877.18013735431,
+      "change": -7242.25
+    }
+  },
+  "prediction": {
+    "central_coverage": 0.77,
+    "coverage_range": [
+      0.77,
+      0.81
+    ],
+    "rough_arithmetic_in_explanation": 0.79,
+    "direction_match": true,
+    "inside_predicted_range": true,
+    "actual_minus_central_times": 0.017157891761340083,
+    "borrowing_years": [
+      2027
+    ]
+  },
+  "invariants": {
+    "base_financials_match_saved_output": true,
+    "restored_base_matches_before_exactly": true,
+    "portfolio_settings_unchanged": true,
+    "portfolio_results_unchanged": true,
+    "only_capex_input_changed": true,
+    "base_ai_review_accepted": true,
+    "changed_inputs_reject_stale_review": true,
+    "base_restores_ai_acceptance": true,
+    "source_files_unchanged": true,
+    "module_defaults_unchanged": true
+  },
+  "checks": {
+    "before": {
+      "valid": true,
+      "passed": 29,
+      "total": 29,
+      "failed": [],
+      "maximum_absolute_residual_usdm": 1.1641532182693481e-10,
+      "cash_floor_usdm": 25000,
+      "cash_floor_pass": true,
+      "lowest_year_end_cash_usdm": 42590.52254292858
+    },
+    "after": {
+      "valid": true,
+      "passed": 29,
+      "total": 29,
+      "failed": [],
+      "maximum_absolute_residual_usdm": 2.3283064365386963e-10,
+      "cash_floor_usdm": 25000,
+      "cash_floor_pass": true,
+      "lowest_year_end_cash_usdm": 25000.0
+    },
+    "restored-base": {
+      "valid": true,
+      "passed": 29,
+      "total": 29,
+      "failed": [],
+      "maximum_absolute_residual_usdm": 1.1641532182693481e-10,
+      "cash_floor_usdm": 25000,
+      "cash_floor_pass": true,
+      "lowest_year_end_cash_usdm": 42590.52254292858
+    }
+  },
+  "ai_guard_errors": {
+    "before": [],
+    "after": [
+      "Review belongs to different inputs or evidence. Rerun the AI review.",
+      "Archived prompt does not match current inputs."
+    ],
+    "restored-base": []
+  },
+  "gate": {
+    "before": {
+      "eligible_for_committee_review_only": false,
+      "new_allocation_status": "REVIEW REQUIRED",
+      "reasons": [
+        "Forecast first-year operating cash flow does not cover cash capital spending.",
+        "Evidence review is pending or raises a concern requiring committee review."
+      ],
+      "rules": [
+        {
+          "check": "Shared units",
+          "status": "PASS",
+          "observed": "USD millions, except coverage (times)",
+          "boundary": "USD millions; coverage in times"
+        },
+        {
+          "check": "Linked accounting",
+          "status": "PASS",
+          "observed": "Valid",
+          "boundary": "Every accounting and funding check passes"
+        },
+        {
+          "check": "Operating cash-flow coverage",
+          "status": "REVIEW",
+          "observed": "0.826x",
+          "boundary": "At least 1.000x when monitored equity is held"
+        },
+        {
+          "check": "Additional borrowing",
+          "status": "PASS",
+          "observed": "USD 0.000 million",
+          "boundary": "No modeled new borrowing when monitored equity is held"
+        },
+        {
+          "check": "Portfolio mandate",
+          "status": "PASS",
+          "observed": "PASS",
+          "boundary": "Return, risk and reserve rules pass"
+        },
+        {
+          "check": "AI evidence challenge",
+          "status": "REVIEW",
+          "observed": "insufficient_evidence",
+          "boundary": "Valid review with no unresolved concern when monitored equity is held"
+        }
+      ],
+      "monitored_equity_share": 0.35,
+      "scope": "QQQ, ONEQ and VUG are a proposed growth-equity monitoring proxy, not measured Amazon exposure."
+    },
+    "after": {
+      "eligible_for_committee_review_only": false,
+      "new_allocation_status": "REVIEW REQUIRED",
+      "reasons": [
+        "Forecast first-year operating cash flow does not cover cash capital spending.",
+        "Forecast requires additional borrowing to preserve its cash floor.",
+        "Evidence review is pending or raises a concern requiring committee review."
+      ],
+      "rules": [
+        {
+          "check": "Shared units",
+          "status": "PASS",
+          "observed": "USD millions, except coverage (times)",
+          "boundary": "USD millions; coverage in times"
+        },
+        {
+          "check": "Linked accounting",
+          "status": "PASS",
+          "observed": "Valid",
+          "boundary": "Every accounting and funding check passes"
+        },
+        {
+          "check": "Operating cash-flow coverage",
+          "status": "REVIEW",
+          "observed": "0.787x",
+          "boundary": "At least 1.000x when monitored equity is held"
+        },
+        {
+          "check": "Additional borrowing",
+          "status": "REVIEW",
+          "observed": "USD 1,218.227 million",
+          "boundary": "No modeled new borrowing when monitored equity is held"
+        },
+        {
+          "check": "Portfolio mandate",
+          "status": "PASS",
+          "observed": "PASS",
+          "boundary": "Return, risk and reserve rules pass"
+        },
+        {
+          "check": "AI evidence challenge",
+          "status": "REVIEW",
+          "observed": "Pending or invalid",
+          "boundary": "Valid review with no unresolved concern when monitored equity is held"
+        }
+      ],
+      "monitored_equity_share": 0.35,
+      "scope": "QQQ, ONEQ and VUG are a proposed growth-equity monitoring proxy, not measured Amazon exposure."
+    },
+    "restored-base": {
+      "eligible_for_committee_review_only": false,
+      "new_allocation_status": "REVIEW REQUIRED",
+      "reasons": [
+        "Forecast first-year operating cash flow does not cover cash capital spending.",
+        "Evidence review is pending or raises a concern requiring committee review."
+      ],
+      "rules": [
+        {
+          "check": "Shared units",
+          "status": "PASS",
+          "observed": "USD millions, except coverage (times)",
+          "boundary": "USD millions; coverage in times"
+        },
+        {
+          "check": "Linked accounting",
+          "status": "PASS",
+          "observed": "Valid",
+          "boundary": "Every accounting and funding check passes"
+        },
+        {
+          "check": "Operating cash-flow coverage",
+          "status": "REVIEW",
+          "observed": "0.826x",
+          "boundary": "At least 1.000x when monitored equity is held"
+        },
+        {
+          "check": "Additional borrowing",
+          "status": "PASS",
+          "observed": "USD 0.000 million",
+          "boundary": "No modeled new borrowing when monitored equity is held"
+        },
+        {
+          "check": "Portfolio mandate",
+          "status": "PASS",
+          "observed": "PASS",
+          "boundary": "Return, risk and reserve rules pass"
+        },
+        {
+          "check": "AI evidence challenge",
+          "status": "REVIEW",
+          "observed": "insufficient_evidence",
+          "boundary": "Valid review with no unresolved concern when monitored equity is held"
+        }
+      ],
+      "monitored_equity_share": 0.35,
+      "scope": "QQQ, ONEQ and VUG are a proposed growth-equity monitoring proxy, not measured Amazon exposure."
+    }
+  },
+  "actions": {
+    "before": {
+      "investment_action": "Pilot the monitoring workflow on paper; defer new money pending review.",
+      "system_decision": "REVISE before decision use"
+    },
+    "after": {
+      "investment_action": "Pilot the monitoring workflow on paper; defer new money pending review.",
+      "system_decision": "REVISE before decision use"
+    },
+    "restored-base": {
+      "investment_action": "Pilot the monitoring workflow on paper; defer new money pending review.",
+      "system_decision": "REVISE before decision use"
+    }
+  }
+}
+PASS: linked accounting, cash floors, input isolation, AI guards, and exact base restoration.
