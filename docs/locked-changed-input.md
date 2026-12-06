@@ -4,11 +4,11 @@
 
 # Fresh capstone Locked Changed-Input Record
 
-**Status: Matt authorized committing this assisted prediction before the $210 billion test on December 6, 2026. Prepared for the pre-run lock; the scenario has not been run. The assignment's independently written prediction requirement remains unresolved.** The Project 2 record remains a separate historical artifact. The $160 billion capex development probe is already known and cannot be represented as an unseen test.
+**Status: Assisted prediction committed and verified on GitHub before the December 6, 2026 experiment. Test, comparison and exact base restoration are complete. The AI-off authorship requirement remains unresolved.** The Project 2 record remains a separate historical artifact. The $160 billion capex development probe is already known and cannot be represented as an unseen test.
 
 ## Before the run — AI-assisted Amazon prediction draft
 
-**Drafting note:** The baseline figures come from saved model output. The active forecast is Matt's revised text below. The changed-input model has not been executed; the range is a judgment, not a statistical confidence interval. Earlier assistant wording is retained at the end for history and is superseded by Matt's latest text.
+**Drafting note:** The baseline figures come from saved model output. The active forecast is Matt's revised text below. At the pre-run commit the changed-input model had not been executed; results are now recorded below. The range is a judgment, not a statistical confidence interval. Earlier assistant wording is retained at the end for history and is superseded by Matt's latest text.
 
 I'm modifying Amazon's 2026 cash capital spending from $200 billion to $210 billion. That is a $10 billion increase, or 5%. I would like to know if Amazon can still support its investment program when spending is higher than the base case. The $210 billion is a stress assumption, not new guidance from Amazon.
 
@@ -45,22 +45,27 @@ I want to keep the real funding on hold. My system decision would remain revised
 - AI-assisted draft prepared: December 6, 2026, before any execution of this selected scenario.
 - Matt's revised wording received: December 6, 2026; the explanatory arithmetic was explicitly clarified to 0.79x.
 - Independent AI-off authorship: not established; this draft is AI-assisted.
-- GitHub commit URL proving the chosen record existed before the run: pending.
+- GitHub commit proving the prediction came first: [213c92e](https://github.com/mcioccia/Amazon-Capstone/commit/213c92e80136565b0fe0437adb4261401ab47ba1); [immutable prediction](https://github.com/mcioccia/Amazon-Capstone/blob/213c92e80136565b0fe0437adb4261401ab47ba1/docs/locked-changed-input.md).
 - Pre-run preparation timestamp (UTC): 2026-12-06T21:10:45.846428+00:00
 - Execution order authorized by Matt: commit and verify on GitHub first; only then run and compare. No claim of AI-off authorship is made.
 
 **Stop here. Review the draft and its authorship limitation, then commit and push the chosen record before running the selected scenario. An assisted record can demonstrate chronology but does not fulfill the AI-off authorship requirement.**
 
-## After the run
+## After the run — December 6, 2026
 
-- Run time and exact command or app controls:
-- Before output link:
-- After output link:
-- Actual changes, in the same units:
-- Match or mismatch with the prediction:
-- Diagnosis:
-- Investment action and system decision after the result:
-- Result commit URL:
+- Pre-run commit time: **December 06, 2026, 04:11:39 PM EST**; verified public bytes before execution.
+- Run time: **December 06, 2026, 04:14:30 PM EST** through **December 06, 2026, 04:14:32 PM EST**.
+- Command from the Capstone folder: `python run_capex_test.py --output-dir outputs/capex-210bn-2026-12-06` (Python 3.12 environment).
+- [Before output](../outputs/capex-210bn-2026-12-06/before.json), [after output](../outputs/capex-210bn-2026-12-06/after.json), [restored base](../outputs/capex-210bn-2026-12-06/restored-base.json).
+- [Full visible comparison, annual trace, checks and diagnosis](../outputs/capex-210bn-2026-12-06/comparison.md).
+- Actual 2026 coverage: **0.787158x**, down **0.038483x**; within the **0.77x–0.81x** prediction range, but **+0.017158x** above the **0.77x** central prediction.
+- New borrowing: **$1.218227 billion in 2027**, consistent with the predicted timing. Ending cash reaches the $25 billion floor after funding.
+- 2026 cash after capex: **negative $44.696843 billion**, a **$9.825000 billion deterioration**. Economic FCFF is reported separately in the comparison.
+- Diagnosis: higher depreciation reduces modeled first-year taxes by $0.175 billion; CFO rises by that amount, partially offsetting the $10 billion spending increase. The accumulated spending increase creates a 2027 funding gap. The numerical center was conservative; the direction, range, borrowing year and unchanged portfolio prediction matched.
+- All **29 accounting/funding checks** pass in each run; all cash floors and experiment invariants pass. Restored base matches exactly. The stale AI review is correctly rejected for changed inputs and accepted again on restoration; no new AI call was made.
+- Engine action remains **paper pilot; defer real funding**, and system verdict remains **REVISE before decision use**. The combined gate remains **REVIEW REQUIRED** with an additional borrowing reason. These are model outputs and the comparison with Matt's pre-run position, not a fabricated new post-run endorsement.
+- Result and reproduction commit: [334b5c8](https://github.com/mcioccia/Amazon-Capstone/commit/334b5c8a75672aa7adeb9d79654010b1232c9d85); [immutable result comparison](https://github.com/mcioccia/Amazon-Capstone/blob/334b5c8a75672aa7adeb9d79654010b1232c9d85/outputs/capex-210bn-2026-12-06/comparison.md).
+- Authorship limitation: this prediction was AI-assisted. The public commit proves ordering but does not satisfy the independently written AI-off requirement.
 
 ## Spelling-corrected draft supplied December 3, 2026
 
