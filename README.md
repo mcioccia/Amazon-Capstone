@@ -78,7 +78,7 @@ The [research record](docs/professional-feature-research.md) cites CFA Institute
 - [Validation and AI use](docs/validation-and-ai-use.md)
 - [Data and reuse record](docs/data-and-reuse.md)
 - [Finish-by-Friday plan](docs/build-plan.md)
-- [Assisted pre-run prediction and completed comparison](docs/locked-changed-input.md) — chronology verified; AI-off authorship remains unresolved.
+- [Pre-run prediction and completed comparison](docs/locked-changed-input.md) — chronology verified. Matt states the final prediction was independently written with AI off; see the dated [authorship clarification](docs/prediction-authorship-clarification.md), which also discloses earlier AI assistance. Original archived outputs retain their original labels.
 - [$210 billion test: before, after, borrowing and accounting checks](outputs/capex-210bn-2026-12-06/comparison.md)
 - [Submission manifest — incomplete](docs/manifest.md)
 
