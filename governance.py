@@ -65,7 +65,7 @@ def build_lineage(result):
             "Student's independent filing check remains separate; historical, not current.")
     add("Management investment outlook anchor",amazon["assumptions"]["capex_2026"],"USD millions","guidance anchor",
         amazon["sources"]["guidance"],"2026 outlook published 2026-02-05",corporate_cutoff,corporate_download,
-        "Assistant checked the published company-wide outlook",
+        "Assistant source check Dec 2; Matt amount comparison and screenshot Dec 3",
         "Not disclosed AI-only investment. Mapping to cash purchases is a model judgment.")
     controls = amazon["controls"]
     active = result["company_inputs"]
@@ -195,6 +195,10 @@ def committee_packet(result, diagnostics=None):
     lines.extend("- "+_cell(x) for x in result.get("system_blockers",[]))
     lines.extend(["- Independent student source check, fresh pre-run prediction commit, actual challenge record, partner reproduction and final recordings require their actual artifacts; this export does not mark them complete.",
                   "- The code does not know underlying fund holdings unless a dated file is supplied. Holdings parsing checks arithmetic, not source truth or historical publication timing; the explorer is informational and does not feed the decision gate. It does not translate Amazon growth directly into an ETF return."])
+    if result.get("evidence_register"):
+        lines.extend(["", "## Recorded evidence and pending human work", "", "| Evidence | Status | File |", "| --- | --- | --- |"])
+        lines.extend("| "+_cell(row["Evidence"])+" | "+_cell(row["Status"])+" | "+_cell(row["File"])+" |" for row in result["evidence_register"])
+        lines.extend(["", "The dated register supersedes old administrative pending labels in archived engine outputs. It does not change numerical results, AI acceptance checks or the investment gate. Recorded evidence is not automatic committee approval."])
     if diagnostics is not None:
         lines.extend(["", "## Attached diagnostic results", "", "Supplied code-computed diagnostic outputs, not a new run or a probability forecast.", "", "```json",json.dumps(diagnostics,indent=2,allow_nan=False,default=str),"```"])
     lines.extend(["", "## Source fingerprints at export", "", "Hashes identify the source files currently on disk. Keep the full scenario JSON; the hashes do not authenticate an independently supplied older result.","",

@@ -1,4 +1,4 @@
-**AI use:** OpenAI Codex helped adapt the engines, design the monitor, write documentation and test the app. Purdue GenAI Studio supplied evidence interpretations using `codellama:latest` and `gpt-oss:120b`. Matt owns the analysis and final decision; this is an unfinished capstone draft.
+**AI use:** OpenAI Codex helped adapt the engines, design the monitor, write documentation and test the app. Purdue GenAI Studio supplied evidence interpretations using `codellama:latest` and `gpt-oss:120b`. Matt owns the analysis and final decision; the submission evidence still being completed is identified in the manifest.
 
 **Educational purposes only. Not financial or investment advice.**
 
@@ -8,9 +8,9 @@
 
 **Question:** Does Amazon's spending-payoff story warrant additional review even when the portfolio passes its mandate?
 
-The working prototype links the Amazon Project 1 operating model to the Project 2 portfolio engine. Amazon's forecast operating cash-flow coverage and borrowing needs flow into a portfolio review gate. A generative-AI evidence reviewer interprets management's narrative, subject to citation, input-fingerprint and numerical-claim guards. A portfolio pass alone cannot clear the combined review gate.
+The committee workbench links the Amazon Project 1 operating model to the Project 2 portfolio engine. Amazon's forecast operating cash-flow coverage and borrowing needs flow into a portfolio review gate. A generative-AI evidence reviewer interprets management's narrative, subject to citation, input-fingerprint and numerical-claim guards. A portfolio pass alone cannot clear the combined review gate.
 
-**Current status:** historical rehearsal; Matt approved the paper-pilot scope, monitoring rule and **revise before decision use** system verdict on December 3, 2026. The application runs offline without an API key. A [real Purdue review and correction record](docs/ai-review-challenge.md) is saved: the revised response passes structural checks and concludes insufficient evidence. Matt's exact critique is included in the [completed review](outputs/ai-review-completed-2026-12-02.json). A fresh app session requires loading that completed review or running a new one; nothing submits trades.
+**Current status:** historical rehearsal; Matt approved the paper-pilot scope, monitoring rule and **revise before decision use** system verdict on December 3, 2026. The application runs offline without an API key. A [real Purdue review and correction record](docs/ai-review-challenge.md) is saved: the revised response passes structural checks and concludes insufficient evidence. Matt's exact critique is included in the [completed review](outputs/ai-review-completed-2026-12-02.json). A fresh app session automatically loads that actual completed review and validates it against the selected inputs. Changed inputs invalidate it; nothing submits trades. The **Locked test** view presents the completed $210bn experiment separately from live controls.
 
 ## Start the app
 
@@ -27,24 +27,32 @@ Open the local URL printed by Streamlit. If the default port is busy, append `--
 From an installed environment, one command reproduces the visible financial result:
 
 ```powershell
-.\.venv\Scripts\python.exe monitor.py
+.\.venv\Scripts\python.exe build_report.py
 ```
 
-It writes [outputs/base-result.json](outputs/base-result.json). Run checks with:
+It writes the current [visible result](outputs/dashboard-2026-12-06/visible-result.md), [reviewed base JSON](outputs/dashboard-2026-12-06/reviewed-base-result.json) and [committee packet](outputs/dashboard-2026-12-06/committee-packet.md). Original engine outputs and the locked experiment stay unchanged. Run checks with:
 
 ```powershell
 .\.venv\Scripts\python.exe verify.py
+.\.venv\Scripts\python.exe check_dashboard.py
 ```
 
 ## How to operate it
 
-1. Read the historical-data warning and the separate investment and system recommendations.
-2. Move Amazon cash spending, AWS growth or its pre-depreciation margin. Read the cash-coverage ratio and portfolio review reason.
-3. Open **Capital & cash flow** for the full statements and cash bridges; **Portfolio risk** for baselines, risk contributions and correlations.
-4. Open **AI evidence review**. Sign in to Purdue, list your available models, run the review, challenge it against the sources and save the complete evidence record. The key is never written to a file by this app.
-5. Restore the original base. An older AI response becomes invalid after an input changes.
+1. **Decision** separates the investment action from whether the system is ready for decision use. Cards above the tabs always reflect the selected live inputs.
+2. Click **Load locked $210bn inputs** in the sidebar (use the upper-left arrow if it is collapsed). It resets all independent controls to the experiment settings. Coverage becomes 0.787× and the old base AI review is correctly invalidated.
+3. Open **Locked test** for the saved prediction range, actual result, cash-floor chart, 2027 financing bridge, 29/29 checks and original GitHub commit. This archive does not change with the sidebar.
+4. Use **Amazon cash** for statements and reconciliations, **Portfolio** for baselines and risk attribution, and **Stress lab** for disclosed development scenarios. An infeasible mandate stays infeasible.
+5. Use **AI review** to inspect the saved actual response and Matt's critique or obtain a new review for changed inputs. Enter an API key privately; it is never written to a file by the app.
+6. Open **Evidence** for the source ledger, recorded/pending work and a downloadable committee packet. Click **Restore original base** to reset independent controls and reload the archived base review.
 
-The app does not automatically save a response to the repository. Use its download button and place the reviewed record in `outputs/`. Retain the original response when correcting it.
+A new response is not automatically saved to the repository. Download the complete review and retain its original if you correct it. The dashboard has no trade-execution capability.
+
+### Completed $210bn result
+
+Coverage falls from **0.826× to 0.787×**, inside Matt's 0.77–0.81× prediction range. The model needs **$1.218bn of borrowing in 2027**. All accounting checks pass, the original base restores exactly and the portfolio remains unchanged. **Paper pilot / defer funding; revise before decision use** remains the recorded two-part position. See the [current memo](docs/decision-memo.md).
+
+The historical engines are deliberately preserved for exact experiment reproduction. `reporting.current_presentation` replaces outdated administrative labels using dated evidence; it never alters corporate calculations, portfolio results, AI acceptance or the combined gate. `reporting.load_experiment` rejects altered/missing archived test files.
 
 ### Purdue connection troubleshooting
 
@@ -71,13 +79,15 @@ The [research record](docs/professional-feature-research.md) cites CFA Institute
 
 ## Read the evidence without running anything
 
-- [Visible result](outputs/visible-result.md)
-- [Deeper diagnostics](outputs/deeper-diagnostics.md)
-- [Generated committee packet](outputs/committee-packet.md)
-- [Decision memo — draft](docs/decision-memo.md)
+- [Current visible result](outputs/dashboard-2026-12-06/visible-result.md)
+- [Current deeper diagnostics](outputs/dashboard-2026-12-06/deeper-diagnostics.md)
+- [Current committee packet](outputs/dashboard-2026-12-06/committee-packet.md)
+- [Decision memo](docs/decision-memo.md)
 - [Validation and AI use](docs/validation-and-ai-use.md)
 - [Data and reuse record](docs/data-and-reuse.md)
-- [Finish-by-Friday plan](docs/build-plan.md)
+- [Remaining work and recording plan](docs/build-plan.md)
+- [Launch-post draft for Matt’s review](docs/launch-post.md)
+- [Dashboard operation and verification](docs/dashboard-update.md)
 - [Pre-run prediction and completed comparison](docs/locked-changed-input.md) — chronology verified. Matt states the final prediction was independently written with AI off; see the dated [authorship clarification](docs/prediction-authorship-clarification.md), which also discloses earlier AI assistance. Original archived outputs retain their original labels.
 - [$210 billion test: before, after, borrowing and accounting checks](outputs/capex-210bn-2026-12-06/comparison.md)
 - [Submission manifest — incomplete](docs/manifest.md)
@@ -86,7 +96,7 @@ The [research record](docs/professional-feature-research.md) cites CFA Institute
 
 Amazon's original operating, financing and accounting links are adapted in `corporate.py`. The original DCF is preserved under `reused/project1/`, but the capstone does not compute a price target, WACC or terminal value. Project 2's portfolio math is reused in `portfolio.py`, with its frozen data and CPI-vintage logic in `allocation.py`. Original files and hashes are preserved for inspection.
 
-New work includes the shared-input review gate in `monitor.release_gate`, the AI evidence interpretation in `ai_review.review_with_purdue`, its guard in `ai_review.validate_response`, committee analytics in `analytics.py`, evidence/export helpers in `governance.py`, and the integrated Streamlit views in `app.py` and `terminal_views.py`.
+New work includes the shared-input review gate in `monitor.release_gate`, the AI evidence interpretation in `ai_review.review_with_purdue`, its guard in `ai_review.validate_response`, committee analytics in `analytics.py`, evidence/export helpers in `governance.py`, and the integrated Streamlit views in `app.py`, `terminal_views.py` and `dashboard.py`. `reporting.py` binds the saved experiment to verified file hashes and updates administrative evidence status without changing the engines.
 
 ## Limits that affect the decision
 

@@ -13,19 +13,12 @@ import monitor
 import governance
 import analytics
 import terminal_views
+import reporting
+import dashboard
 
 ROOT = Path(__file__).resolve().parent
-st.set_page_config(page_title="Amazon | Capital & Portfolio Monitor", page_icon="📊", layout="wide")
-st.markdown("""<style>
-.block-container{max-width:1440px;padding-top:2.1rem;padding-bottom:4rem}
-h1,h2,h3{letter-spacing:-.03em} [data-testid="stMetric"]{background:#f1f5f9;border:1px solid #dce4ed;border-radius:12px;padding:18px}
-[data-testid="stMetricLabel"]{color:#334155} [data-testid="stMetricValue"]{color:#0f172a}
-.hero{background:linear-gradient(115deg,#0c1c34,#164e63);padding:30px 32px;border-radius:16px;color:#fff;margin-bottom:18px}
-.hero h1{color:#fff;margin:6px 0 10px;font-size:2.5rem}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;color:#a5f3fc}
-.hero p{color:#dbeafe;font-size:17px;max-width:950px;margin-bottom:0}
-.call{border-left:4px solid #0e7490;padding:14px 20px;background:#f0f9ff;border-radius:6px;color:#0f172a;min-height:116px}
-.call b{font-size:18px}.small{font-size:13px;color:#475569}
-</style>""", unsafe_allow_html=True)
+st.set_page_config(page_title="Amazon | Capital & Portfolio Monitor", page_icon="ðŸ“Š", layout="wide")
+dashboard.apply_style()
 
 DEFAULTS={"capex":200.0,"aws":24.0,"margin":59.0,"target":7.49,"risk":10.0,"cost":10.0,"window":59,"reserve":3.0}
 for key,value in DEFAULTS.items():
@@ -35,9 +28,33 @@ for key,value in DEFAULTS.items():
 def reset():
     for key, value in DEFAULTS.items():
         st.session_state[key] = value
-    previous=st.session_state.pop("review", None)
+    previous = st.session_state.pop("review", None)
     if previous:
-        st.session_state.setdefault("review_history",[]).append(previous)
+        st.session_state.setdefault("review_history", []).append(previous)
+    try:
+        st.session_state["review"] = reporting.load_completed_review()
+    except (OSError, ValueError):
+        pass
+
+
+def load_test():
+    reset()
+    st.session_state["capex"] = 210.0
+
+
+if "_archive_initialized" not in st.session_state:
+    st.session_state["_archive_initialized"] = True
+    try:
+        st.session_state["review"] = reporting.load_completed_review()
+    except (OSError, ValueError) as exc:
+        st.session_state["archive_error"] = str(exc)
+
+try:
+    experiment = reporting.load_experiment()
+except (OSError, ValueError, KeyError) as exc:
+    experiment = None
+    st.error("Saved experiment unavailable: " + str(exc))
+
 
 def store_review(record):
     previous=st.session_state.get("review")
@@ -46,9 +63,12 @@ def store_review(record):
     st.session_state["review"]=record
 
 with st.sidebar:
-    st.markdown("### CAPITAL / MONITOR")
-    st.caption("CAPSTONE · HISTORICAL REHEARSAL")
+    st.markdown('<div class="sidebar-brand">AMAZON <span>/</span> CAPITAL</div>', unsafe_allow_html=True)
+    st.caption("COMMITTEE RESEARCH / HISTORICAL PILOT")
+    st.markdown("#### Select the comparison")
+    st.button("Load locked $210bn inputs", key="load_locked_test", on_click=load_test, width="stretch", type="primary", disabled=experiment is None)
     st.button("Restore original base", key="reset", on_click=reset, width="stretch")
+    st.caption("Both case buttons reset all independent controls. The saved experiment is never overwritten.")
     st.markdown("#### Amazon operating assumptions")
     capex = st.slider("2026 cash capital spending ($bn)",160.0,240.0,None,5.0,key="capex")
     aws = st.slider("2026 AWS revenue growth (%)",16.0,32.0,None,1.0,key="aws")
@@ -67,7 +87,7 @@ with st.sidebar:
 company_inputs = {"capex_2026":capex*1000,"aws_growth":aws/100,"aws_predep_margin":margin/100}
 settings = allocation.BASE | {"target":target,"vol_limit":risk,"cost_bp":cost,"window":window,"reserve":reserve}
 try:
-    result = monitor.run(company_inputs,settings,st.session_state.get("review"))
+    result = reporting.current_presentation(monitor.run(company_inputs,settings,st.session_state.get("review")))
 except (ValueError, KeyError, OSError) as exc:
     st.error("The system stopped: " + str(exc))
     st.stop()
@@ -78,33 +98,30 @@ if not result["company"]["valid"]:
 c = result["company_metrics"]
 p = result["portfolio"]
 mix = p.get("results",{}).get("Constrained")
-st.markdown("""<div class="hero"><div class="eyebrow">AMAZON · CAPITAL PRODUCTIVITY · COMMITTEE REVIEW</div>
-<h1>Capital, cash flow & the committee decision</h1><p>A research workbench connecting Amazon’s investment economics with portfolio risk, evidence and the limits of the recommendation.</p></div>""",unsafe_allow_html=True)
-st.caption("OpenAI Codex helped build and test this system; Matt owns the analysis and final decision. Educational demonstration, not investment advice.")
-st.warning("Historical rehearsal · Company-wide spending includes more than AI. The archived inputs do not support a current investment authorization.")
-a,b=st.columns(2)
-with a:
-    st.markdown('<div class="call"><span class="small">PROPOSED INVESTMENT ACTION</span><br><b>'+html.escape(result["investment_action"])+ '</b></div>',unsafe_allow_html=True)
-with b:
-    st.markdown('<div class="call"><span class="small">SYSTEM DECISION</span><br><b>Revise before decision use</b><br>Refresh inputs, approve the review policy, and complete a real AI evidence review.</div>',unsafe_allow_html=True)
-st.write("")
+dashboard.hero(result, experiment)
+st.markdown('<div class="section-label">LIVE MODEL / SELECTED SIDEBAR INPUTS</div>', unsafe_allow_html=True)
 cols=st.columns(4)
 cols[0].metric("2026 operating cash flow",f"${c['operating_cash_flow']/1000:,.1f}bn")
-cols[1].metric("2026 cash after capex",f"${c['cash_after_capex']/1000:,.1f}bn")
-cols[2].metric("Cash spending coverage",f"{c['cash_coverage']:.2f}×")
+cols[1].metric("2026 cash after capex",terminal_views._billions(c["cash_after_capex"]))
+cols[2].metric("Cash spending coverage",f"{c['cash_coverage']:.3f}×")
 cols[3].metric("Portfolio net estimate",f"{mix['net']*100:.3f}%" if mix else "No mix")
 st.caption("Amazon cards are modeled 2026 results. Cash after capex = operating cash flow − cash purchases; it is distinct from FCFF. Portfolio estimate deducts the one-time switching cost from a historical annual mean.")
-overview,company_tab,portfolio_tab,stress_tab,ai_tab,evidence_tab=st.tabs(["Committee overview","Capital & cash flow","Portfolio risk","Stress laboratory","AI evidence review","Evidence & export"])
+overview,test_tab,company_tab,portfolio_tab,stress_tab,ai_tab,evidence_tab=st.tabs(["Decision","Locked test","Amazon cash","Portfolio","Stress lab","AI review","Evidence"])
 
 with overview:
+    if experiment:
+        dashboard.experiment_preview(experiment)
     terminal_views.render_base_comparison(result,monitor.run())
     st.subheader("A portfolio pass is one part of the decision")
     left,right=st.columns([1.15,1])
     with left:
         st.markdown("**Shared input: cash spending coverage**")
-        st.write(f"${c['operating_cash_flow']/1000:,.2f}bn operating cash flow ÷ ${c['cash_capex']/1000:,.2f}bn cash capex = {c['cash_coverage']:.3f}×.")
+        st.write(f"USD {c['operating_cash_flow']/1000:,.2f}bn operating cash flow ÷ USD {c['cash_capex']/1000:,.2f}bn cash capex = {c['cash_coverage']:.3f}×.")
         st.write("A result below 1.00× means forecast operating cash flow does not fund that year's cash spending. It calls for review; it does not imply insolvency or a forecast ETF loss.")
-        st.error(result["gate"]["new_allocation_status"]) if result["gate"]["reasons"] else st.info(result["gate"]["new_allocation_status"])
+        if result["gate"]["reasons"]:
+            st.warning(result["gate"]["new_allocation_status"])
+        else:
+            st.info(result["gate"]["new_allocation_status"])
         for reason in result["gate"]["reasons"]:
             st.write("• " + reason)
     with right:
@@ -115,7 +132,7 @@ with overview:
             {"Stage":"Portfolio engine","Output":"Minimum-volatility eligible mix and two baselines"},
             {"Stage":"Combined monitor","Output":"Require review even when portfolio math passes"},
         ]),hide_index=True,width="stretch")
-        st.caption("Proposed policy: Amazon cash pressure and its AI evidence concerns require review when the candidate holds QQQ, ONEQ or VUG. These funds are a monitoring proxy, not measured Amazon exposure. Invalid accounts or a failed mandate always block progression. The policy needs your approval.")
+        st.caption("Policy approved for paper testing on December 3: Amazon cash pressure and its AI evidence concerns require review when the candidate holds QQQ, ONEQ or VUG. These funds are a monitoring proxy, not measured Amazon exposure. Invalid accounts or a failed mandate always block progression. This is not authorization for real funding.")
     with st.expander("Decision rules: what passed and what still needs review",expanded=True):
         st.dataframe(pd.DataFrame(result["gate"]["rules"]),hide_index=True,width="stretch")
         st.caption("A financial pass, an evidence review and committee authorization are separate. These tests never authorize a trade.")
@@ -131,6 +148,12 @@ with overview:
         tooltip=["Year","Measure",alt.Tooltip("USD billions:Q",format=".2f")]).properties(height=310)
     st.altair_chart(chart,width="stretch")
     st.caption("Scenario projections for 2026–2030; not management guidance. Earlier investment affects depreciation and later capex responds to AWS capacity assumptions.")
+
+with test_tab:
+    if experiment:
+        dashboard.render_experiment(experiment, result)
+    else:
+        st.error("The saved experiment failed its file-integrity check. Restore the original evidence before relying on this view.")
 
 with company_tab:
     terminal_views.render_cash_flow(result)
@@ -181,7 +204,11 @@ with stress_tab:
 
 with ai_tab:
     st.subheader("Make the evidence reviewer earn its conclusion")
-    st.write("The AI interprets management's spending narrative and challenges the assumptions. Code computes the numbers. An unresolved Amazon concern requires review when the candidate holds the designated QQQ, ONEQ or VUG monitoring sleeves, even if the allocation passes. A real AI review remains required evidence for this capstone regardless of the selected allocation.")
+    if not result["ai_guard_errors"]:
+        st.success("Completed Purdue review loaded and valid for these inputs. Its insufficient-evidence assessment remains a reason for committee review.")
+    elif st.session_state.get("review"):
+        st.warning("The archived review is retained, but does not pass acceptance for these inputs. Restore base or obtain a new scenario-specific review.")
+    st.write("The AI interprets management's spending narrative and challenges the assumptions. Code computes the numbers. An unresolved Amazon concern requires review when the candidate holds the designated QQQ, ONEQ or VUG monitoring sleeves, even if the allocation passes. The completed base review is loaded automatically and checked against the active inputs. Changing inputs can invalidate it; it is not treated as clearance for a new scenario.")
     packet=result["ai_packet"]
     prompt=ai_review.build_prompt(packet)
     with st.expander("Exact prompt and evidence packet"):
@@ -190,7 +217,7 @@ with ai_tab:
     mode=st.radio("Access route",["Purdue API","Manual protocol"],horizontal=True)
     if mode=="Purdue API":
         st.link_button("Open Purdue GenAI Studio","https://genai.rcac.purdue.edu/")
-        st.caption("Sign in, then Settings → Account → API Keys. The key stays in this app session; it is not saved in the evidence record.")
+        st.caption("Sign in, then Settings â†’ Account â†’ API Keys. The key stays in this app session; it is not saved in the evidence record.")
         api_key=st.text_input("API key (private)",type="password",value=os.environ.get("GENAI_API_KEY",""))
         if st.button("List my available models"):
             try:
@@ -257,6 +284,7 @@ with ai_tab:
         st.caption("Pending: " + issue)
 
 with evidence_tab:
+    dashboard.evidence_register(result)
     st.subheader("A dated, inspectable record")
     lineage=pd.DataFrame(governance.build_lineage(result))
     lineage["Source link"]=lineage["source"].map(lambda value:value if str(value).startswith(("http://","https://")) else None)
@@ -264,20 +292,22 @@ with evidence_tab:
     st.dataframe(lineage[lineage["label"].isin(chosen_classes)],hide_index=True,width="stretch",column_config={"Source link":st.column_config.LinkColumn("Open source")})
     diagnostics=analytics.portfolio_diagnostics(p,settings)
     packet_text=governance.committee_packet(result,diagnostics)
+    if experiment:
+        packet_text += "\n" + reporting.experiment_markdown(experiment)
     st.download_button("Export committee decision packet (.md)",packet_text,"committee-decision-packet.md","text/markdown")
     with st.expander("Preview the committee packet"):
         st.markdown(packet_text)
     st.write("This is a historical integration rehearsal, not a replay of a strategy that existed at that time. Portfolio terms were approved after the archived price cutoff. Corporate assumptions use the earlier Project 1 snapshot.")
     evidence=json.loads((ROOT/"data/evidence.json").read_text(encoding="utf-8"))
     for item in evidence["items"]:
-        st.markdown(f"**[{item['id']}]({item['source']})** · {item['published']} · {item['locator']}")
+        st.markdown(f"**[{item['id']}]({item['source']})** Â· {item['published']} Â· {item['locator']}")
         st.caption(item["context"])
     st.markdown("**Numerical checks against the Amazon annual filing**")
     st.write("FY2025 operating cash flow: $139,514m; gross purchases of property and equipment: $131,819m; sale proceeds and incentives: $3,499m. Reported net capex is $128,320m and reported free cash flow is $11,194m. These do not equal the model's economic FCFF measure.")
-    st.caption("Assistant source check completed December 2. Your independent check is still pending.")
+    st.caption("Assistant filing reconciliation: December 2. Matt’s separate $200bn guidance source check, exact interpretation and screenshot were saved December 3; that check does not independently verify every historical line above.")
     st.markdown("**Still needed before final submission**")
-    st.write("Real AI run and challenge · approved monitoring policy and final thesis · fresh locked prediction committed before its run · independent source check · partner cold run · final videos, transcripts and GitHub manifest.")
+    st.write("Fresh Capstone partner cold run Â· final launch-post review Â· videos with face visible Â· corrected transcripts/captions Â· final manifest and access checks. The policy, source check, Purdue challenge and locked $210bn test are recorded.")
     st.download_button("Download this scenario and all linked results",json.dumps(result,indent=2,allow_nan=False),"capstone-scenario.json","application/json")
 
 st.divider()
-st.caption("Original work reused: Amazon Project 1 operating model and Project 2 portfolio/CPI engine. Proposed capstone policy is under review. A change in inputs invalidates an older AI review.")
+st.caption("Original work reused: Amazon Project 1 operating model and Project 2 portfolio/CPI engine. Paper-pilot monitoring policy approved December 3; real funding remains on hold. A change in inputs invalidates an older AI review.")
