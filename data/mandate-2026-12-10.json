@@ -1,0 +1,14 @@
+{
+  "disclosure": "I used OpenAI Codex to implement and test this educational mandate. I own the analysis and decision. Not financial or investment advice.",
+  "version": "2026-12-10",
+  "user_approved": {"real_growth_annual_pct": 3.0, "investment_horizon_years": 5, "planned_withdrawals": 0, "drawdown_pause_pct": 10.0},
+  "planning_inflation_pct": 2.5,
+  "inflation_basis": "Retained labelled course planning estimate, not observed inflation or a current forecast. Separate from the archived CPI liquidity signal.",
+  "annual_volatility_limit_pct": 10.0,
+  "pilot_years": 1,
+  "monitoring": "Monthly paper NAV review; annual scheduled rebalancing. At a 10% or larger peak-to-current drawdown, pause new allocations and discretionary rebalancing pending review; no automatic sale or guaranteed loss floor.",
+  "uncertainty_method": {"name": "Circular moving-block bootstrap, simultaneous lower bounds on six asset means", "replicates": 5000, "seed": 43900, "block_months": 3, "confidence": 0.9, "sensitivity_blocks": [6, 12], "sensitivity_confidence": 0.95},
+  "method_status": "Analyst implementation choices documented before this run, not an additional AI-off prediction or a claim of client-selected statistical settings.",
+  "prespecified_stresses": {"target_shifts_pp": [-1.0, 0.0, 1.0], "legacy_target_pct": 7.49, "windows_months": [48, 36], "switching_costs_bp": [25, 50], "bil_floor_pct": 20, "volatility_limit_pct": 9, "cpi_lag_days": 30},
+  "scope": "Retrospective coursework analysis using unchanged archived data; no current trade authorization. Five-year real growth is an objective; the annual arithmetic screen does not establish five-year compound growth."
+}
