@@ -57,8 +57,19 @@ test_reject_undefined_or_nonfinite_controls (test_system.IntegratedTests.test_re
 test_review_binds_source_hashes_and_dates (test_system.IntegratedTests.test_review_binds_source_hashes_and_dates) ... ok
 test_saved_portfolio_reproduces (test_system.IntegratedTests.test_saved_portfolio_reproduces) ... ok
 test_shared_input_changes_real_gate (test_system.IntegratedTests.test_shared_input_changes_real_gate) ... ok
+test_bounds_and_costs_reconcile (test_uncertainty.UncertaintyTests.test_bounds_and_costs_reconcile) ... ok
+test_confidence_monotonicity_and_constant_series (test_uncertainty.UncertaintyTests.test_confidence_monotonicity_and_constant_series) ... ok
+test_drawdown_and_invalid_accounts_take_precedence (test_uncertainty.UncertaintyTests.test_drawdown_and_invalid_accounts_take_precedence) ... ok
+test_drawdown_boundary_missing_and_invalid (test_uncertainty.UncertaintyTests.test_drawdown_boundary_missing_and_invalid) ... ok
+test_five_year_compounding_and_initial_cost (test_uncertainty.UncertaintyTests.test_five_year_compounding_and_initial_cost) ... ok
+test_goal_is_compounded_and_independent_of_prices (test_uncertainty.UncertaintyTests.test_goal_is_compounded_and_independent_of_prices) ... ok
+test_joint_blocks_preserve_pairs_and_are_repeatable (test_uncertainty.UncertaintyTests.test_joint_blocks_preserve_pairs_and_are_repeatable) ... ok
+test_no_candidate_when_even_max_asset_bound_below_target (test_uncertainty.UncertaintyTests.test_no_candidate_when_even_max_asset_bound_below_target) ... ok
+test_original_experiment_is_unchanged (test_uncertainty.UncertaintyTests.test_original_experiment_is_unchanged) ... ok
+test_policy_overlay_cannot_release_nominal_pass (test_uncertainty.UncertaintyTests.test_policy_overlay_cannot_release_nominal_pass) ... ok
+test_shorter_window_candidates_really_satisfy_rules (test_uncertainty.UncertaintyTests.test_shorter_window_candidates_really_satisfy_rules) ... ok
 
 ----------------------------------------------------------------------
-Ran 58 tests in 4.552s
+Ran 69 tests in 8.709s
 
 OK
