@@ -28,3 +28,9 @@ The automated suite passed 58 tests, and six Streamlit workflow checks passed. T
 A browser inspection on December 6 checked the Decision page, prediction-range chart and commit timeline, annual cash/funding table, portfolio comparison, AI-review rejection at $210bn, acceptance after base restoration, and completed/pending evidence register. The review corrected low-contrast custom headings, a Unicode display issue and an accidental Streamlit object-documentation dump. Those display fixes are included in the final app. The workflow check now explicitly rejects object-documentation leakage.
 
 The inspected viewport was 1280 × 720, with the sidebar both collapsed and expanded. The selected live case was restored to the original base after inspection. This was an assistant browser review, not an independent partner cold run; a phone layout was not separately verified. Real recordings, final access checks and the fresh Capstone partner run remain pending in the manifest.
+
+## December 10 — mandate and uncertainty update
+
+The new default uses the approved real-growth goal and a separately labelled planning inflation estimate. **Mandate & uncertainty** shows nominal versus conservative return, all fund-level bounds, the saved 14-case comparison, and five-year resampling diagnostics. Optional actual-NAV inputs implement the 10% pause; absence of NAV is explicitly NOT OBSERVED. The sidebar distinguishes revised policy from original-base and locked-test modes. Revised inputs correctly invalidate the original AI review.
+
+Nine automated workflows verify revised startup, exact drawdown pause, restoration, original experiment, accounting drilldown and infeasibility. The current committee download includes the uncertainty verdict and source lineage. Original engine and experiment artifacts remain unchanged.

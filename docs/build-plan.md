@@ -2,7 +2,7 @@
 
 **Educational purposes only. Not financial or investment advice.**
 
-# Remaining work — updated December 6, 2026
+# Remaining work — updated December 10, 2026
 
 Brightspace deadline supplied by Matt: **December 10, 2026**. The earlier December 4 target has passed. The working sequence now is to finish validation, freeze the version used on camera and complete the submission before the deadline. No recording or submission is marked completed without evidence.
 
@@ -14,7 +14,11 @@ Brightspace deadline supplied by Matt: **December 10, 2026**. The earlier Decemb
 - Prediction committed before the $210bn test; before/after/base-restoration results: December 6. Matt's statement about independently writing the final prediction is recorded in the authorship clarification.
 - Dashboard and committee documents updated to show the completed test. Frozen numerical engines and original experiment evidence are preserved.
 
-## Next: real partner cold run
+## Next: review the revised result, then cold run
+
+The approved mandate is now documented and the uncertainty study is executed. Full-history eligibility is zero; keep this honest result. The revised target invalidates the archived AI review, so obtain and challenge a new input-matched review before representing current evidence as complete. Resolve the recorded source-rights and CPI-data gaps separately; this change does not resolve them.
+
+## Real partner cold run
 
 Send the repository link and nothing else. Ask the reviewer to use a fresh copy and only the README. Record their name/date, commit or download, commands, first failure or no failure, elapsed time, result location, a control changed and what happened. Save the real observations in `docs/validation-and-ai-use.md`. Fix any actual failure and retain the rerun. Automated app tests are separate evidence.
 

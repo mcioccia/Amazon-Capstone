@@ -1,4 +1,4 @@
-**AI use:** OpenAI Codex helped build, test and document this system and draft this post. Purdue GenAI Studio supplied evidence interpretations. Matt owns the analysis and final decision; this draft needs his review before any optional publication.
+**AI use:** I used OpenAI Codex to build, test and document this system and draft this post. Purdue GenAI Studio supplied evidence interpretations. The analysis and final decision are mine; I will review this draft before any optional publication.
 
 **Educational purposes only. Not financial or investment advice.**
 
@@ -6,7 +6,7 @@
 
 A portfolio can pass its numerical rules while the business evidence behind an investment still deserves scrutiny. That is the problem behind my Amazon Capital & Portfolio Monitor. My capstone connects the corporate-finance work from Project 1 with the investment-management work from Project 2. The aim is to help a committee understand when a mathematical pass is insufficient grounds to move forward.
 
-My current position has two parts: pilot the monitoring process on paper, and revise the system before using it for real investment decisions. Those statements describe different choices. Paper testing can help expose weaknesses. Approving real-money use would require stronger evidence, aligned information dates and independent reproduction. The application does not execute trades or present the model's portfolio as an authorized allocation.
+My current position is to continue paper research, defer allocation, and revise the system before decision use. My December 10 mandate is 3% real annual growth over five years, no withdrawals, and pause/review after a 10% drop. With 2.5% planning inflation the nominal hurdle is 5.575%. Full history admits 3,665 nominal mixes but none after the uncertainty allowance. The nominal candidate estimates 5.655%; its conservative net bound is 2.098%. Shorter windows change eligibility, so I cannot treat a favorable window as independent confirmation. The app does not execute trades.
 
 ## Following the money between two components
 
@@ -36,6 +36,6 @@ The actual accepted base review concludes that the evidence is insufficient. Tha
 
 The dashboard now separates live scenario controls from the frozen experiment and gives the committee access to the cash bridge, prediction comparison, mandate checks, source dates and remaining work. Its data remains historical: Amazon's information cutoff is February 2026, fund prices end in September, and the portfolio exercise is dated October 30. This is not a contemporaneous backtest or a current recommendation.
 
-Before real funding, the evidence needs refreshing and stronger support connecting investment to future cash generation. Financing assumptions, fund exposure and the sample-derived return objective also need review. A fresh Capstone partner cold run and final submission checks remain pending. My intended use remains a paper pilot with review conditions, rather than treating a clean interface or a passing optimizer as proof that an investment is ready.
+Before real funding, the evidence needs refreshing and stronger support connecting investment to future cash generation. The revised objective repairs the sample-derived target, but financing assumptions, fund exposure and estimation stability still need review. A fresh Capstone partner cold run and final submission checks remain pending. My intended use remains a paper pilot with review conditions, rather than treating a clean interface or a passing optimizer as proof that an investment is ready.
 
 [Repository and operating instructions](https://github.com/mcioccia/Amazon-Capstone) · [Decision memo](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/decision-memo.md) · [Executed experiment](https://github.com/mcioccia/Amazon-Capstone/blob/main/outputs/capex-210bn-2026-12-06/comparison.md)

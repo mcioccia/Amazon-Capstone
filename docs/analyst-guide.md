@@ -44,3 +44,9 @@ None of those measures by itself is a stock-price target. This capstone delibera
 5. Explain why the portfolio stays unchanged while the combined gate adds a borrowing concern. The model does not translate Amazon spending into an ETF return.
 6. On **AI review**, show that changed inputs invalidate the original base response. Restore base to demonstrate its acceptance returning.
 7. Finish on **Evidence** with the completed records and the honest remaining cold-run/recording work. A valid model run does not authorize funding.
+
+## December 10 — start with the revised mandate
+
+The app now opens on the independently chosen 3% real goal, five-year no-withdrawal horizon and 10% drawdown pause. With 2.5% planning inflation the nominal hurdle is 5.575%. Show **Mandate & uncertainty**: 3,665 nominal mixes, zero uncertainty-qualified mixes, and the nominal candidate's 5.655% estimate versus 2.098% conservative bound. Explain why a passing historical mean is insufficient evidence. The 48/36-month replacement searches pass but do not rescue the fixed full-history candidate; window choice changes the answer.
+
+Show observed drawdown as NOT OBSERVED until real paper-NAV data is supplied. A synthetic 100-to-90 NAV check is a test, not an actual client loss. The locked-test tab and Restore original base button use the older mandate and preserve that evidence. They do not override current eligibility. The current evidence packet is exported from the selected scenario.

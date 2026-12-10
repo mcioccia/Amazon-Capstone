@@ -1,14 +1,22 @@
-**AI use:** OpenAI Codex helped build, test and document the system; Purdue GenAI Studio supplied evidence interpretations using `codellama:latest` and `gpt-oss:120b`. Matt owns the analysis and final decision. The approved paper-pilot position is retained; this update reports the completed stress test.
+**AI use:** I used OpenAI Codex to build, test and document the system; Purdue GenAI Studio supplied evidence interpretations using `codellama:latest` and `gpt-oss:120b`. The analysis and final decision are mine. This update reports the revised mandate and uncertainty study alongside the preserved experiment.
 
 **Educational purposes only. Not financial or investment advice.**
 
 # Committee decision — Amazon Capital & Portfolio Monitor
 
-**Action: pilot the monitoring process on paper; defer new funding. System: revise before decision use.** Matt approved the historical scope, monitoring rule and two-part recommendation on December 3, 2026. The December 6 test strengthens the funding concern without changing that recorded position. This memo does not imply a new personal or committee approval.
+**Action: continue paper research; defer allocation. System: revise before decision use.** The December 10 mandate is 3% real annual growth over five years, no withdrawals, and a pause for review at a 10% peak-to-current drop. This retains the paper-only intent and does not authorize real funding. No mix clears the full-history uncertainty screen.
 
 **Scope and dates:** USD billions unless stated; corporate information through February 6, 2026; fund prices through September 2026; portfolio exercise October 30, 2026; test executed December 6. This combines archived projects with different dates. It is neither a contemporaneous strategy backtest nor a current investment recommendation.
 
-## The spending stress reached the cash floor
+## The revised mandate does not clear uncertainty
+
+At the retained **2.5% planning inflation estimate**, the exact nominal annual hurdle is `(1.03 × 1.025 − 1) = 5.575%`. The 10% annual volatility ceiling, BIL/CPI reserve policy, equal-weight benchmark and 10 bp switching cost remain. The annual arithmetic-return screen is a planning approximation, not proof of the five-year compounded goal. A 10% drawdown pauses new allocations and discretionary rebalancing; it is not an automatic sale or guaranteed loss ceiling. Actual paper NAV has not been supplied.
+
+The nominal search admits **3,665** mixes. Its least-volatile candidate is **10% ONEQ, 10% VUG, 80% BIL**, with a **5.655% net estimate** and **4.182% annual volatility**. The approximate simultaneous conservative net bound is only **2.098%**; **zero** mixes qualify after uncertainty. The 48- and 36-month replacement searches find 3,364 and 1,286 qualifying mixes, respectively, but the fixed base candidate fails the uncertainty screen throughout the study. This window dependence supports deferral, not choosing the most favorable window.
+
+The method uses 5,000 joint three-month block resamples and approximate 90% simultaneous lower bounds across fund means. Six- and twelve-month blocks and a 95% bound also leave full-history eligibility at zero. Five-year counterfactual resampling gives the nominal candidate a 0.598%–5.914% p10–p90 real-CAGR range. These are historical resampling diagnostics, not guaranteed coverage or forecast probabilities. Details and limitations are in the [computed study](uncertainty-analysis.md).
+
+## The preserved spending stress reached the cash floor
 
 | Model result | $200bn base | $210bn test | Change |
 | --- | ---: | ---: | ---: |
@@ -22,9 +30,9 @@ The independent input is starting cash capex, increased by $10bn. The existing m
 
 Matt predicted 0.77× coverage within a 0.77–0.81× judgment range and possible borrowing, especially in 2027. Actual coverage of 0.787158× is inside the range and borrowing occurs in that year. The [public prediction commit](https://github.com/mcioccia/Amazon-Capstone/commit/213c92e80136565b0fe0437adb4261401ab47ba1) precedes execution. All 29 engine checks pass in each run and the base restores exactly. The [record](locked-changed-input.md) retains the prediction, actual comparison, diagnosis and [Matt's authorship clarification](prediction-authorship-clarification.md). No archived prediction or result was changed by this dashboard update.
 
-## Why the portfolio pass does not authorize funding
+## The older portfolio pass belongs to the locked experiment
 
-The constrained allocation is unchanged: **15% QQQ, 5% ONEQ, 15% VUG, 65% BIL; 0% IEF and LQD**. Its estimated first-year net return is **7.498%** and annual volatility **7.241%**. It passes the 7.49% objective, 10% volatility ceiling and effective 10% BIL floor under the archived CPI rule. Equal weight fails the risk ceiling; inverse volatility fails the return objective. The return cushion is only 0.8034 basis points.
+The archived allocation remained **15% QQQ, 5% ONEQ, 15% VUG, 65% BIL; 0% IEF and LQD**. Its **7.498%** net estimate and **7.241%** volatility passed the old 7.49% objective, risk and reserve rules. That locked result is preserved; it is not a pass under the revised uncertainty-inclusive mandate.
 
 Amazon's cash coverage and borrowing feed a separate review rule when QQQ, ONEQ or VUG is held. These are monitoring proxies, not measured Amazon exposures. The $210bn change adds a borrowing review reason while portfolio estimates remain fixed. The combined decision remains **REVIEW REQUIRED**. Invalid accounting or an ineligible portfolio always blocks progression. A funded cash floor is not proof of a sound investment thesis or insolvency risk being absent.
 
@@ -32,6 +40,6 @@ Amazon's cash coverage and borrowing feed a separate review rule when QQQ, ONEQ 
 
 The actual Purdue review concludes **insufficient evidence** that the supplied spending narrative substantiates future cash generation. Its corrected response and Matt's challenge are retained. The completed base review loads automatically; on changed inputs, fingerprint and prompt guards reject it. No new AI interpretation was obtained for the $210bn case. Numeric results are computed by code, not the model.
 
-**Committee ask:** permit further paper testing only. Reconsider progression whenever CFO/capex is below 1.00×, new borrowing is needed, the payoff evidence remains unresolved, accounting fails or no portfolio meets the mandate. The base already triggers review, and the test adds financing pressure. Before real funding or system approval, align and refresh source dates, substantiate cash conversion and financing assumptions, defend the sample-derived objective, resolve AI concerns for the actual inputs, and complete a fresh Capstone cold run. No real-money allocation range is authorized.
+**Committee ask:** permit further paper research only; no real-money allocation range is authorized. Reconsider progression whenever CFO/capex is below 1.00×, borrowing is needed, payoff evidence is unresolved, accounting fails, no portfolio clears uncertainty, or drawdown reaches 10%. Before funding or system approval, refresh and align sources, substantiate cash conversion and financing, demonstrate stability without choosing only favorable windows, obtain an input-matched AI review, and complete a fresh Capstone cold run. The independently chosen objective repairs the former sample-derived target; it does not establish attainability.
 
-The system cannot establish the return on AI spending, Amazon's current fair value, exact fund-level Amazon exposure or a maximum-loss guarantee. Final recordings and access checks also remain pending. Read the [current visible output](../outputs/dashboard-2026-12-06/visible-result.md), [full test](../outputs/capex-210bn-2026-12-06/comparison.md) and [validation record](validation-and-ai-use.md).
+The system cannot establish the return on AI spending, Amazon's current fair value, exact fund-level Amazon exposure or a maximum-loss guarantee. Yahoo redistribution terms and the missing October 2025 CPI observation remain unresolved. Final recordings and access checks also remain pending. Read the [current visible output](../outputs/mandate-2026-12-10/visible-result.md), [preserved locked test](../outputs/capex-210bn-2026-12-06/comparison.md) and [validation record](validation-and-ai-use.md).
