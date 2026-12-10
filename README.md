@@ -1,4 +1,4 @@
-**AI use:** OpenAI Codex helped adapt the engines, design the monitor, write documentation and test the app. Purdue GenAI Studio supplied evidence interpretations using `codellama:latest` and `gpt-oss:120b`. Matt owns the analysis and final decision; the submission evidence still being completed is identified in the manifest.
+**AI use:** I used OpenAI Codex to adapt the engines, design the monitor, write documentation and test the app. Purdue GenAI Studio supplied evidence interpretations using `codellama:latest` and `gpt-oss:120b`. The analysis and final decision are mine; unfinished submission evidence is identified in the manifest.
 
 **Educational purposes only. Not financial or investment advice.**
 
@@ -10,7 +10,9 @@
 
 The committee workbench links the Amazon Project 1 operating model to the Project 2 portfolio engine. Amazon's forecast operating cash-flow coverage and borrowing needs flow into a portfolio review gate. A generative-AI evidence reviewer interprets management's narrative, subject to citation, input-fingerprint and numerical-claim guards. A portfolio pass alone cannot clear the combined review gate.
 
-**Current status:** historical rehearsal; Matt approved the paper-pilot scope, monitoring rule and **revise before decision use** system verdict on December 3, 2026. The application runs offline without an API key. A [real Purdue review and correction record](docs/ai-review-challenge.md) is saved: the revised response passes structural checks and concludes insufficient evidence. Matt's exact critique is included in the [completed review](outputs/ai-review-completed-2026-12-02.json). A fresh app session automatically loads that actual completed review and validates it against the selected inputs. Changed inputs invalidate it; nothing submits trades. The **Locked test** view presents the completed $210bn experiment separately from live controls.
+**Current status — December 10:** continue paper research; **defer allocation and revise before decision use**. My revised mandate is 3% real annual growth over five years, no withdrawals, and pause/review after a 10% peak-to-current drop. The retained 2.5% planning inflation estimate converts the goal to a **5.575% nominal hurdle**. Full-history uncertainty analysis finds **no qualifying mix**, despite 3,665 ordinary qualifying mixes. Shorter windows give different answers; the app does not discard the failing base. Read the [mandate](docs/mandate.md) and [computed study](docs/uncertainty-analysis.md).
+
+The application runs offline without an API key. The [actual Purdue review and challenge](docs/ai-review-challenge.md) is preserved but correctly rejected for revised inputs. A new review remains pending. The **Locked test** view retains the original $210bn experiment and its old mandate. Nothing submits trades.
 
 ## Start the app
 
@@ -27,10 +29,10 @@ Open the local URL printed by Streamlit. If the default port is busy, append `--
 From an installed environment, one command reproduces the visible financial result:
 
 ```powershell
-.\.venv\Scripts\python.exe build_report.py
+.\.venv\Scripts\python.exe run_uncertainty.py
 ```
 
-It writes the current [visible result](outputs/dashboard-2026-12-06/visible-result.md), [reviewed base JSON](outputs/dashboard-2026-12-06/reviewed-base-result.json) and [committee packet](outputs/dashboard-2026-12-06/committee-packet.md). Original engine outputs and the locked experiment stay unchanged. Run checks with:
+It writes the current [visible result](outputs/mandate-2026-12-10/visible-result.md), [full analysis JSON](outputs/mandate-2026-12-10/analysis.json) and [committee packet](outputs/mandate-2026-12-10/committee-packet.md). It uses archived data, not a network refresh. `build_report.py` reproduces the older December 6 presentation only. Original engines and the locked experiment stay unchanged. Run checks with:
 
 ```powershell
 .\.venv\Scripts\python.exe verify.py
@@ -40,7 +42,7 @@ It writes the current [visible result](outputs/dashboard-2026-12-06/visible-resu
 ## How to operate it
 
 1. **Decision** separates the investment action from whether the system is ready for decision use. Cards above the tabs always reflect the selected live inputs.
-2. Click **Load locked $210bn inputs** in the sidebar (use the upper-left arrow if it is collapsed). It resets all independent controls to the experiment settings. Coverage becomes 0.787× and the old base AI review is correctly invalidated.
+2. Open **Mandate & uncertainty** for estimates versus conservative bounds, method stresses and five-year paths. **Load revised mandate** restores current policy. Optional paper-NAV fields apply the 10% drawdown pause; missing observations remain **NOT OBSERVED**. **Load locked $210bn inputs** instead restores the historical experiment settings; its portfolio pass is under the old mandate.
 3. Open **Locked test** for the saved prediction range, actual result, cash-floor chart, 2027 financing bridge, 29/29 checks and original GitHub commit. This archive does not change with the sidebar.
 4. Use **Amazon cash** for statements and reconciliations, **Portfolio** for baselines and risk attribution, and **Stress lab** for disclosed development scenarios. An infeasible mandate stays infeasible.
 5. Use **AI review** to inspect the saved actual response and Matt's critique or obtain a new review for changed inputs. Enter an API key privately; it is never written to a file by the app.
@@ -79,9 +81,10 @@ The [research record](docs/professional-feature-research.md) cites CFA Institute
 
 ## Read the evidence without running anything
 
-- [Current visible result](outputs/dashboard-2026-12-06/visible-result.md)
-- [Current deeper diagnostics](outputs/dashboard-2026-12-06/deeper-diagnostics.md)
-- [Current committee packet](outputs/dashboard-2026-12-06/committee-packet.md)
+- [Current visible result](outputs/mandate-2026-12-10/visible-result.md)
+- [Mandate and uncertainty method](docs/mandate.md)
+- [Current committee packet](outputs/mandate-2026-12-10/committee-packet.md)
+- [Historical December 6 corporate diagnostics](outputs/dashboard-2026-12-06/deeper-diagnostics.md)
 - [Decision memo](docs/decision-memo.md)
 - [Validation and AI use](docs/validation-and-ai-use.md)
 - [Data and reuse record](docs/data-and-reuse.md)
@@ -96,10 +99,10 @@ The [research record](docs/professional-feature-research.md) cites CFA Institute
 
 Amazon's original operating, financing and accounting links are adapted in `corporate.py`. The original DCF is preserved under `reused/project1/`, but the capstone does not compute a price target, WACC or terminal value. Project 2's portfolio math is reused in `portfolio.py`, with its frozen data and CPI-vintage logic in `allocation.py`. Original files and hashes are preserved for inspection.
 
-New work includes the shared-input review gate in `monitor.release_gate`, the AI evidence interpretation in `ai_review.review_with_purdue`, its guard in `ai_review.validate_response`, committee analytics in `analytics.py`, evidence/export helpers in `governance.py`, and the integrated Streamlit views in `app.py`, `terminal_views.py` and `dashboard.py`. `reporting.py` binds the saved experiment to verified file hashes and updates administrative evidence status without changing the engines.
+New work includes the shared-input review gate in `monitor.release_gate`, the AI evidence interpretation in `ai_review.review_with_purdue`, its guard in `ai_review.validate_response`, committee analytics in `analytics.py`, and evidence/export helpers in `governance.py`. `uncertainty.py` adds joint-block mean uncertainty, a revised eligibility overlay and drawdown checks; `mandate_views.py` presents them. `reporting.py` binds the saved experiment to verified file hashes and updates administrative evidence status without changing the archived engines.
 
 ## Limits that affect the decision
 
-This uses Amazon's February information snapshot with the saved October portfolio exercise. It is a rehearsal combining prior projects, **not a historical strategy backtest and not a current recommendation**. Later quarterly evidence has not been incorporated. The source packet does not isolate AI spending or the payoff on it. Fund holdings are not loaded, so Amazon's look-through portfolio exposure is unknown. Historical fund means are estimates, the target was sample-derived, and the volatility ceiling does not promise a loss limit.
+This uses Amazon's February information snapshot with the saved October portfolio exercise. It is a rehearsal combining prior projects, **not a historical strategy backtest and not a current recommendation**. Later quarterly evidence has not been incorporated. The source packet does not isolate AI spending or its payoff. Fund holdings are not loaded, so Amazon's look-through exposure is unknown. The revised goal is independently chosen; historical means and uncertainty bounds remain estimates. Neither the volatility ceiling nor the drawdown pause promises a loss limit. Five-year resampling frequencies are not forecast probabilities. Yahoo redistribution terms and the missing October 2025 CPI observation remain unresolved provenance issues.
 
 For a candidate holding QQQ, ONEQ or VUG, the gate requires review when first-year operating cash flow covers less than cash capex, additional borrowing is modeled or an Amazon AI concern is unresolved. Those funds are a growth-equity monitoring proxy, not measured Amazon exposure. Without that sleeve, Amazon-specific checks are **not applicable**, not falsely marked completed. Invalid accounts or a failed mandate always block progression. This is a monitoring rule, not a claim that a shortfall makes Amazon insolvent. Matt approved it for the historical paper pilot on December 3, 2026; real decision use remains subject to revision and the outstanding evidence requirements.

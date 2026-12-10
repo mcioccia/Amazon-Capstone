@@ -16,7 +16,7 @@ import allocation
 import monitor
 
 ROOT = Path(__file__).resolve().parent
-AI_DISCLOSURE = "**AI use:** OpenAI Codex helped build the system and prepare this export. Matt owns the analysis and final decision; unresolved evidence is identified below."
+AI_DISCLOSURE = "**AI use:** I used OpenAI Codex to help build the system and prepare this export. The analysis and final decision are mine; unresolved evidence is identified below."
 EDUCATION_DISCLOSURE = "**Educational purposes only. Not financial or investment advice.**"
 HOLDING_COLUMNS = ["fund", "issuer", "weight_pct", "as_of", "source"]
 MANDATE_SOURCE = "https://github.com/mcioccia/Amazon-Project-2/blob/main/docs/mandate.md"
@@ -90,6 +90,8 @@ def build_lineage(result):
             info["period"],monitor_cutoff,fund["downloaded_at"],"Frozen file hash checked before model run",
             "Adjusted prices can be revised. The archive is not evidence of a live historical strategy.")
     settings=result["portfolio_settings"]
+    revised = "uncertainty" in result
+    mandate_source = "https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/mandate.md" if revised else MANDATE_SOURCE
     for key,name,unit,limitation in [
         ("target","Net return objective","percent per year","Sample-derived target; expected return is an estimate, not a promise."),
         ("vol_limit","Annual volatility ceiling","percent annualized","Standard deviation limit, not a maximum-loss guarantee."),
@@ -99,8 +101,10 @@ def build_lineage(result):
         ("qqq_shift","QQQ return-estimate adjustment","percentage points per year","Scenario judgment applied to the historical annualized mean."),
         ("lag","CPI-vintage delay","calendar days","Only eligible archived vintages are used; missing vintages stop the search."),
     ]:
-        add(name,settings[key],unit,"judgment / policy",MANDATE_SOURCE,
-            "One-year paper pilot; annual rebalance",monitor_cutoff,"Mandate documented after the historical price cutoff",
+        if revised and key == "target":
+            limitation = "Approved 3% real goal; 2.5% labelled planning inflation converts to 5.575% nominal. Annual arithmetic screen does not prove five-year compounded performance."
+        add(name,settings[key],unit,"judgment / policy",mandate_source,
+            "Five-year horizon; one-year paper pilot; annual rebalance" if revised else "One-year paper pilot; annual rebalance",monitor_cutoff,"Mandate documented after the historical price cutoff",
             "Active control value from this exported result",limitation)
     p=result["portfolio"]
     sig=p.get("signal")
@@ -109,7 +113,7 @@ def build_lineage(result):
             sig["prior_month"]+" to "+sig["month"],sig["cutoff"],sig["download"],
             "Same-vintage calculation; effective vintage "+sig["vintage"],
             "CPI reserve rule is a policy judgment, not demonstrated market-timing alpha.")
-        add("Effective BIL floor",p["floor"]*100,"percent of portfolio","policy calculation",MANDATE_SOURCE,
+        add("Effective BIL floor",p["floor"]*100,"percent of portfolio","policy calculation",mandate_source,
             "Active scenario",monitor_cutoff,sig["download"],"Maximum of entered floor and CPI-triggered floor",
             "Not a forecast of drawdown protection.")
     else:
@@ -174,6 +178,17 @@ def committee_packet(result, diagnostics=None):
     if chosen:
         lines.extend(["", "**Computed constrained weights:** "+", ".join(f"{name} {value*100:.3f}%" for name,value in chosen["weights"].items())+".","",
                       f"Eligible mixes: {p.get('feasible','not recorded')}. One-way turnover: {chosen['turnover']*100:.6f}%. First-year cost: {chosen['cost']*100:.6f} percentage points."])
+    if "uncertainty" in result:
+        study = result["uncertainty"]
+        lines.extend(["", "## Revised mandate and uncertainty", "",
+            "Approved December 10: 3% real annual growth over five years, no withdrawals. At the retained 2.5% planning inflation estimate, the compounded nominal planning hurdle is 5.575%. A 10% peak-to-current drop pauses new allocations and discretionary rebalancing for review; it does not guarantee a maximum loss.", "",
+            f"Ordinary qualifying mixes: {study['nominal']['feasible']}; uncertainty-qualified mixes: {study['feasible']}. Bounds use joint block resampling and approximate simultaneous mean coverage, not guaranteed future returns.", "",
+            "| Nominal candidate | Net estimate (%) | Conservative net bound (%) | Verdict including uncertainty |",
+            "| --- | ---: | ---: | --- |"])
+        for name, item in study["comparisons"].items():
+            lines.append(f"| {_cell(name)} | {100*item['net']:.3f} | {100*item['lower_net']:.3f} | {item['verdict']} |")
+        lines.extend(["", "Observed drawdown: **"+result["drawdown"]["status"]+"**. Missing NAV is not a passing observation.", "",
+            "Method and saved stresses: https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/uncertainty-analysis.md"])
     lines.extend(["", "## Combined gate", "", "**"+result["gate"]["new_allocation_status"]+"**", ""])
     if result["gate"].get("scope"):
         scope=result["gate"]["scope"]

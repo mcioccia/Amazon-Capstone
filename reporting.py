@@ -74,6 +74,8 @@ def current_presentation(result, root=ROOT):
     result["engine_administrative_labels"] = result["system_blockers"]
     records = [
         ("Paper-pilot policy", "Recorded · Dec 3", "docs/decision-memo.md"),
+        ("Revised mandate", "Approved · Dec 10", "docs/mandate.md"),
+        ("Return uncertainty analysis", "Executed · Dec 10", "docs/uncertainty-analysis.md"),
         ("Student source check", "Recorded · Dec 3", "docs/independent-source-check.md"),
         ("Purdue review and challenge", "Recorded · Dec 2", str(REVIEW)),
         ("Prediction and completed experiment", "Recorded · Dec 6", "docs/locked-changed-input.md"),
@@ -103,7 +105,7 @@ def current_presentation(result, root=ROOT):
         blockers.append("Bring the accepted AI assessment and its limitations to committee; passing the review guards does not authorize funding.")
     result["system_blockers"] = blockers
     result["evidence_register"] = evidence
-    result["presentation_updated"] = "2026-12-06"
+    result["presentation_updated"] = "2026-12-10"
     result["presentation_scope"] = "Administrative status updated from documented evidence; original financial outputs and gate preserved."
     return result
 

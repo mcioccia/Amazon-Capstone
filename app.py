@@ -15,12 +15,15 @@ import analytics
 import terminal_views
 import reporting
 import dashboard
+import uncertainty
+import mandate_views
 
 ROOT = Path(__file__).resolve().parent
-st.set_page_config(page_title="Amazon | Capital & Portfolio Monitor", page_icon="ðŸ“Š", layout="wide")
+st.set_page_config(page_title="Amazon | Capital & Portfolio Monitor", page_icon="📊", layout="wide")
 dashboard.apply_style()
 
-DEFAULTS={"capex":200.0,"aws":24.0,"margin":59.0,"target":7.49,"risk":10.0,"cost":10.0,"window":59,"reserve":3.0}
+DEFAULTS={"capex":200.0,"aws":24.0,"margin":59.0,"target":uncertainty.nominal_target_pct(),"risk":10.0,"cost":10.0,"window":59,"reserve":3.0}
+st.session_state.setdefault("mandate_mode", "revised")
 for key,value in DEFAULTS.items():
     if key not in st.session_state:
         st.session_state[key]=value
@@ -28,6 +31,8 @@ for key,value in DEFAULTS.items():
 def reset():
     for key, value in DEFAULTS.items():
         st.session_state[key] = value
+    st.session_state["target"] = 7.49
+    st.session_state["mandate_mode"] = "archive"
     previous = st.session_state.pop("review", None)
     if previous:
         st.session_state.setdefault("review_history", []).append(previous)
@@ -35,6 +40,14 @@ def reset():
         st.session_state["review"] = reporting.load_completed_review()
     except (OSError, ValueError):
         pass
+
+
+def load_revised():
+    reset()
+    st.session_state["target"] = uncertainty.nominal_target_pct()
+    st.session_state["mandate_mode"] = "revised"
+    st.session_state["observed_peak"] = None
+    st.session_state["observed_nav"] = None
 
 
 def load_test():
@@ -66,16 +79,22 @@ with st.sidebar:
     st.markdown('<div class="sidebar-brand">AMAZON <span>/</span> CAPITAL</div>', unsafe_allow_html=True)
     st.caption("COMMITTEE RESEARCH / HISTORICAL PILOT")
     st.markdown("#### Select the comparison")
-    st.button("Load locked $210bn inputs", key="load_locked_test", on_click=load_test, width="stretch", type="primary", disabled=experiment is None)
+    st.button("Load revised mandate", key="load_revised", on_click=load_revised, width="stretch", type="primary")
+    st.button("Load locked $210bn inputs", key="load_locked_test", on_click=load_test, width="stretch", disabled=experiment is None)
     st.button("Restore original base", key="reset", on_click=reset, width="stretch")
-    st.caption("Both case buttons reset all independent controls. The saved experiment is never overwritten.")
+    st.caption("The revised mandate applies uncertainty screening. The two original-case buttons open the archived engine; they do not replace the current mandate.")
+    st.caption("Active mode: " + st.session_state["mandate_mode"])
+    with st.expander("Observed paper NAV — optional"):
+        st.number_input("Prior highest paper NAV", min_value=0.01, value=None, key="observed_peak")
+        st.number_input("Current paper NAV", min_value=0.0, value=None, key="observed_nav")
+        st.caption("Use the same currency/scale. Blank means not observed. No real funds or trades are connected.")
     st.markdown("#### Amazon operating assumptions")
     capex = st.slider("2026 cash capital spending ($bn)",160.0,240.0,None,5.0,key="capex")
     aws = st.slider("2026 AWS revenue growth (%)",16.0,32.0,None,1.0,key="aws")
     margin = st.slider("AWS margin before PPE depreciation (%)",52.0,66.0,None,1.0,key="margin")
     st.caption("Growth fades two percentage points each year. Margin is an analyst assumption, not reported AWS EBITDA.")
     with st.expander("Portfolio mandate and estimates"):
-        target = st.number_input("First-year net return target (%)",0.0,40.0,None,0.1,key="target")
+        target = st.number_input("Annual planning hurdle (%)",0.0,40.0,None,0.1,key="target",format="%.3f")
         risk = st.number_input("Annual volatility ceiling (%)",0.5,50.0,None,0.5,key="risk")
         cost = st.number_input("Switching cost (bp per dollar switched)",0.0,200.0,None,1.0,key="cost")
         window = st.selectbox("Monthly return observations",[59,48,36],index=None,key="window")
@@ -88,6 +107,8 @@ company_inputs = {"capex_2026":capex*1000,"aws_growth":aws/100,"aws_predep_margi
 settings = allocation.BASE | {"target":target,"vol_limit":risk,"cost_bp":cost,"window":window,"reserve":reserve}
 try:
     result = reporting.current_presentation(monitor.run(company_inputs,settings,st.session_state.get("review")))
+    if st.session_state["mandate_mode"] == "revised":
+        result = uncertainty.apply_policy(result, st.session_state.get("observed_peak"), st.session_state.get("observed_nav"))
 except (ValueError, KeyError, OSError) as exc:
     st.error("The system stopped: " + str(exc))
     st.stop()
@@ -106,9 +127,16 @@ cols[1].metric("2026 cash after capex",terminal_views._billions(c["cash_after_ca
 cols[2].metric("Cash spending coverage",f"{c['cash_coverage']:.3f}×")
 cols[3].metric("Portfolio net estimate",f"{mix['net']*100:.3f}%" if mix else "No mix")
 st.caption("Amazon cards are modeled 2026 results. Cash after capex = operating cash flow − cash purchases; it is distinct from FCFF. Portfolio estimate deducts the one-time switching cost from a historical annual mean.")
-overview,test_tab,company_tab,portfolio_tab,stress_tab,ai_tab,evidence_tab=st.tabs(["Decision","Locked test","Amazon cash","Portfolio","Stress lab","AI review","Evidence"])
+overview,mandate_tab,test_tab,company_tab,portfolio_tab,stress_tab,ai_tab,evidence_tab=st.tabs(["Decision","Mandate & uncertainty","Locked test","Amazon cash","Portfolio","Stress lab","AI review","Evidence"])
+
+with mandate_tab:
+    mandate_views.render(result)
 
 with overview:
+    if "uncertainty" in result:
+        st.info("Current mandate: 3% real growth over five years; no withdrawals; 10% drawdown pause. Portfolio eligibility includes the uncertainty allowance. Open Mandate & uncertainty for nominal versus conservative results.")
+    else:
+        st.warning("Archived engine mode: this case uses the original rules and does not establish eligibility under the revised mandate.")
     if experiment:
         dashboard.experiment_preview(experiment)
     terminal_views.render_base_comparison(result,monitor.run())
@@ -200,6 +228,7 @@ with portfolio_tab:
             st.info("Look-through exposure remains unresolved until you supply sourced holdings. This informational explorer does not change the committee gate.")
 
 with stress_tab:
+    st.info("The development scenarios below reproduce the original nominal engine. Current uncertainty-qualified verdicts and target stresses are in Mandate & uncertainty.")
     terminal_views.render_scenario_lab(result)
 
 with ai_tab:
@@ -217,7 +246,7 @@ with ai_tab:
     mode=st.radio("Access route",["Purdue API","Manual protocol"],horizontal=True)
     if mode=="Purdue API":
         st.link_button("Open Purdue GenAI Studio","https://genai.rcac.purdue.edu/")
-        st.caption("Sign in, then Settings â†’ Account â†’ API Keys. The key stays in this app session; it is not saved in the evidence record.")
+        st.caption("Sign in, then Settings → Account → API Keys. The key stays in this app session; it is not saved in the evidence record.")
         api_key=st.text_input("API key (private)",type="password",value=os.environ.get("GENAI_API_KEY",""))
         if st.button("List my available models"):
             try:
@@ -300,13 +329,13 @@ with evidence_tab:
     st.write("This is a historical integration rehearsal, not a replay of a strategy that existed at that time. Portfolio terms were approved after the archived price cutoff. Corporate assumptions use the earlier Project 1 snapshot.")
     evidence=json.loads((ROOT/"data/evidence.json").read_text(encoding="utf-8"))
     for item in evidence["items"]:
-        st.markdown(f"**[{item['id']}]({item['source']})** Â· {item['published']} Â· {item['locator']}")
+        st.markdown(f"**[{item['id']}]({item['source']})** · {item['published']} · {item['locator']}")
         st.caption(item["context"])
     st.markdown("**Numerical checks against the Amazon annual filing**")
     st.write("FY2025 operating cash flow: $139,514m; gross purchases of property and equipment: $131,819m; sale proceeds and incentives: $3,499m. Reported net capex is $128,320m and reported free cash flow is $11,194m. These do not equal the model's economic FCFF measure.")
     st.caption("Assistant filing reconciliation: December 2. Matt’s separate $200bn guidance source check, exact interpretation and screenshot were saved December 3; that check does not independently verify every historical line above.")
     st.markdown("**Still needed before final submission**")
-    st.write("Fresh Capstone partner cold run Â· final launch-post review Â· videos with face visible Â· corrected transcripts/captions Â· final manifest and access checks. The policy, source check, Purdue challenge and locked $210bn test are recorded.")
+    st.write("Fresh Capstone partner cold run · final launch-post review · videos with face visible · corrected transcripts/captions · final manifest and access checks. The policy, source check, Purdue challenge and locked $210bn test are recorded.")
     st.download_button("Download this scenario and all linked results",json.dumps(result,indent=2,allow_nan=False),"capstone-scenario.json","application/json")
 
 st.divider()

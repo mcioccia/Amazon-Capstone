@@ -49,20 +49,25 @@ def apply_style():
     .timeline{border-left:2px solid #d8e1e8;margin:12px 0 12px 5px;padding:0 0 0 18px}
     .timeline div{padding:8px 0}.timeline b{color:#122b45;font-size:13px}.timeline span{display:block;color:#587083;font-size:12px}
     .sidebar-brand{font-size:18px;font-weight:750;letter-spacing:-.03em}.sidebar-brand span{color:#087f8c}
-    @media(max-width:850px){.block-container{padding:1.2rem 1rem 3rem}.hero{padding:23px}.masthead{font-size:9px}.decision{min-height:0}}
+    @media(max-width:850px){.block-container{padding:1.2rem 1rem 3rem}.hero{padding:23px}.masthead{font-size:9px}.decision{min-height:0}
+      [data-testid="stMetric"]{padding:12px 10px}
+      [data-testid="stMetricValue"], [data-testid="stMetricValue"] div{font-size:1.35rem!important;white-space:normal;overflow:visible;text-overflow:clip}
+      [data-testid="stMetricLabel"], [data-testid="stMetricLabel"] p{white-space:normal;overflow:visible;text-overflow:clip}}
     </style>""", unsafe_allow_html=True)
 
 
 def hero(result, archive):
-    case = reporting.selected_case(result, archive) if archive else "Live scenario"
-    st.markdown('<div class="masthead"><strong>AMAZON / CAPITAL REVIEW</strong><span>COMMITTEE WORKBENCH · UPDATED 06 DEC 2026</span></div>', unsafe_allow_html=True)
+    case = "Revised mandate · uncertainty included" if "uncertainty" in result else (reporting.selected_case(result, archive) if archive else "Live scenario")
+    st.markdown('<div class="masthead"><strong>AMAZON / CAPITAL REVIEW</strong><span>COMMITTEE WORKBENCH · UPDATED 10 DEC 2026</span></div>', unsafe_allow_html=True)
     st.markdown('''<div class="hero"><div class="eyebrow">CORPORATE CASH FLOW × PORTFOLIO DISCIPLINE</div>
     <h1>Evidence before allocation.</h1><p>Follow the capital-spending plan into cash generation, funding needs and the investment committee’s decision.</p></div>''', unsafe_allow_html=True)
-    st.caption("OpenAI Codex helped build and test this system; Matt owns the analysis and final decision. Educational demonstration, not financial or investment advice.")
+    st.caption("I used OpenAI Codex to help build and test this system. I own the analysis and final decision. Educational demonstration, not financial or investment advice.")
     st.markdown('<div class="status-strip"><span class="chip warn">HISTORICAL REHEARSAL</span><span class="chip">'+html.escape(case)+'</span><span class="chip">USD BILLIONS · COVERAGE IN TIMES</span><span class="chip">NO TRADE EXECUTION</span></div>', unsafe_allow_html=True)
     first, second = st.columns(2)
     valid_mix = result["portfolio"].get("results", {}).get("Constrained")
-    if not valid_mix:
+    if result.get("drawdown",{}).get("status") == "PAUSE AND REVIEW":
+        action, detail = "Pause and review", result["investment_action"]
+    elif not valid_mix:
         action, detail = "Defer allocation", result["investment_action"]
     elif result["gate"]["reasons"]:
         action, detail = "Pilot on paper. Hold new funding.", "A portfolio pass does not clear cash pressure or unresolved investment-payoff evidence."
@@ -82,7 +87,7 @@ def experiment_preview(archive):
     st.markdown(f'''<div class="insight"><b>The $210bn test: the prediction held; the funding concern intensified.</b>
     <p>Coverage landed at <strong>{a['cash_coverage']['after']:.3f}×</strong>, inside Matt’s range.
     The model needed <strong>${a['additional_borrowing']['after']/1000:.3f}bn of new borrowing in 2027</strong>.
-    The portfolio stayed unchanged and passed; the combined decision still requires review.</p></div>''', unsafe_allow_html=True)
+    The portfolio stayed unchanged and passed the original mandate; this archived pass does not establish eligibility under the revised uncertainty rule.</p></div>''', unsafe_allow_html=True)
     st.caption("Open Locked test for the saved prediction, result, funding bridge and immutable GitHub evidence. Sidebar edits affect the live model, never this archive.")
 
 
