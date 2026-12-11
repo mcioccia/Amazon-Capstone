@@ -1,0 +1,201 @@
+{
+  "disclosure": "OpenAI Codex performed this automated submission audit. Matt owns the analysis and decision. Educational purposes only; not financial or investment advice. This is not a human partner cold run.",
+  "started_utc": "2026-12-11T02:01:31.951869+00:00",
+  "date_local": "2026-12-10",
+  "source": "Fresh clone of the public Amazon-Capstone repository",
+  "code_commit": "1d086a213bed0da780bbf648f0ff6a75ca0bc23f",
+  "python": "Python 3.12.14",
+  "steps": [
+    {
+      "check": "dependencies",
+      "command": "python -m pip check",
+      "exit_code": 0,
+      "seconds": 2.34,
+      "passed": true
+    },
+    {
+      "check": "unit-tests",
+      "command": "python verify.py",
+      "exit_code": 0,
+      "seconds": 18.91,
+      "passed": true
+    },
+    {
+      "check": "financial-reproduction",
+      "command": "python run_uncertainty.py",
+      "exit_code": 0,
+      "seconds": 14.47,
+      "passed": true
+    },
+    {
+      "check": "dashboard-workflows",
+      "command": "python check_dashboard.py",
+      "exit_code": 0,
+      "seconds": 29.85,
+      "passed": true
+    },
+    {
+      "check": "package-versions",
+      "command": "python -m pip freeze",
+      "exit_code": 0,
+      "seconds": 0.72,
+      "passed": true
+    }
+  ],
+  "setup_note": "Windows py launcher did not register Python 3.12 on this host. Used the installed Python 3.12.14 executable to create a fresh isolated environment, then installed requirements.txt. README now explains the prerequisite and executable-path fallback.",
+  "unit_tests": {
+    "disclosure": "OpenAI Codex assisted with code and documentation; the analyst owns the analysis and decision. Education only; not investment advice.",
+    "run_utc": "2026-12-11T02:01:53.318573+00:00",
+    "tests_run": 69,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "scope": "Automated development tests; not a human source check, partner cold run or locked prediction."
+  },
+  "financial_reproduction": {
+    "passed": true,
+    "comparison": "Entire analysis JSON equal after excluding execution timestamps only",
+    "nominal_mixes": 3665,
+    "uncertainty_mixes": 0,
+    "scenario_count": 14,
+    "comparisons": {
+      "Equal weight": {
+        "weights": {
+          "QQQ": 0.16666666666666666,
+          "ONEQ": 0.16666666666666666,
+          "VUG": 0.16666666666666666,
+          "BIL": 0.16666666666666666,
+          "IEF": 0.16666666666666666,
+          "LQD": 0.16666666666666666
+        },
+        "gross": 0.07494385949598528,
+        "net": 0.07494385949598528,
+        "risk": 0.12137798117097887,
+        "reserve": 0.16666666666666666,
+        "turnover": 0.0,
+        "cost": 0.0,
+        "lower_net": -0.025505806593531535,
+        "haircut_pp": 10.044966608951682,
+        "cushion_pp": 1.919385949598528,
+        "conservative_cushion_pp": -8.125580659353155,
+        "nominal_verdict": "FAIL",
+        "verdict": "FAIL",
+        "rules": [
+          "Annual volatility above limit",
+          "Conservative net-return bound below target"
+        ],
+        "nominal_rules": [
+          "Annual volatility above limit"
+        ]
+      },
+      "Inverse volatility": {
+        "weights": {
+          "QQQ": 0.019874140799353488,
+          "ONEQ": 0.02039463012151624,
+          "VUG": 0.02042809336222593,
+          "BIL": 0.843674759195822,
+          "IEF": 0.05366001966221258,
+          "LQD": 0.041968356858869675
+        },
+        "gross": 0.03842729763164054,
+        "net": 0.03775028953911138,
+        "risk": 0.0199906356374337,
+        "reserve": 0.843674759195822,
+        "turnover": 0.6770080925291554,
+        "cost": 0.0006770080925291553,
+        "lower_net": 0.01652565597465758,
+        "haircut_pp": 2.12246335644538,
+        "cushion_pp": -1.7999710460888623,
+        "conservative_cushion_pp": -3.9224344025342424,
+        "nominal_verdict": "FAIL",
+        "verdict": "FAIL",
+        "rules": [
+          "Nominal net estimate below target",
+          "Conservative net-return bound below target"
+        ],
+        "nominal_rules": [
+          "Nominal net estimate below target"
+        ]
+      },
+      "Constrained": {
+        "weights": {
+          "QQQ": 0.0,
+          "ONEQ": 0.1,
+          "VUG": 0.1,
+          "BIL": 0.8,
+          "IEF": 0.0,
+          "LQD": 0.0
+        },
+        "gross": 0.057185188882654794,
+        "net": 0.05655185554932146,
+        "risk": 0.04182223478698945,
+        "reserve": 0.8,
+        "turnover": 0.6333333333333333,
+        "cost": 0.0006333333333333333,
+        "lower_net": 0.020984657808082764,
+        "haircut_pp": 3.5567197741238696,
+        "cushion_pp": 0.08018555493214574,
+        "conservative_cushion_pp": -3.476534219191724,
+        "nominal_verdict": "PASS",
+        "verdict": "FAIL",
+        "rules": [
+          "Conservative net-return bound below target"
+        ],
+        "nominal_rules": []
+      }
+    }
+  },
+  "dashboard": {
+    "disclosure": "OpenAI Codex assisted; Matt owns the analysis and decision. Educational purposes only; not financial or investment advice.",
+    "run_utc": "2026-12-11T02:02:37.463757+00:00",
+    "scope": "Automated Streamlit interactions; not a partner cold run or human visual inspection.",
+    "passed": true,
+    "checks": [
+      {
+        "check": "All eight views render on initial load without an app exception or object dump",
+        "passed": true
+      },
+      {
+        "check": "Revised mandate loads, uncertainty rejects nominal-only pass and stale review stays invalid",
+        "passed": true
+      },
+      {
+        "check": "Synthetic NAV boundary probe pauses at exactly 10%; not a real paper observation",
+        "passed": true
+      },
+      {
+        "check": "Revised reset clears synthetic NAV and restores policy hurdle",
+        "passed": true
+      },
+      {
+        "check": "Test button restores all held-fixed inputs, reproduces coverage and rejects stale AI review",
+        "passed": true
+      },
+      {
+        "check": "2027 cash bridge and balance sheet drill-down render",
+        "passed": true
+      },
+      {
+        "check": "Infeasible live mandate stays infeasible; saved experiment remains unchanged",
+        "passed": true
+      },
+      {
+        "check": "Base restore returns independent controls, numbers and archived AI acceptance",
+        "passed": true
+      },
+      {
+        "check": "Return to revised mandate after verifying the archived base",
+        "passed": true
+      }
+    ]
+  },
+  "server_startup": {
+    "passed": true,
+    "health_http": 200,
+    "health_body": "ok",
+    "page_http": 200,
+    "scope": "Actual local Streamlit startup; app behavior checked separately by nine AppTest workflows. Temporary audit server stopped afterward; existing user app untouched."
+  },
+  "passed": true,
+  "finished_utc": "2026-12-11T02:02:40.131980+00:00"
+}

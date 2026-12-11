@@ -1,0 +1,864 @@
+1
+00:00:00,000 --> 00:00:02,409
+Good afternoon. I used OpenAI
+
+2
+00:00:03,052 --> 00:00:05,823
+Codex to help build and test this app and
+
+3
+00:00:05,823 --> 00:00:08,754
+prepare documentation. I
+
+4
+00:00:08,754 --> 00:00:11,405
+used Purdue GenAI Studio to interpret
+
+5
+00:00:11,405 --> 00:00:13,373
+the business evidence. The analysis and
+
+6
+00:00:13,373 --> 00:00:15,180
+final decision are mine. This is
+
+7
+00:00:15,180 --> 00:00:17,750
+an educational demonstration, not
+
+8
+00:00:17,750 --> 00:00:20,159
+financial or investment advice. This
+
+9
+00:00:20,159 --> 00:00:21,967
+technical walkthrough follows the data
+
+10
+00:00:21,967 --> 00:00:24,256
+into Amazon's statements, the portfolio
+
+11
+00:00:24,256 --> 00:00:26,103
+search, and the combined decision. My
+
+12
+00:00:26,103 --> 00:00:28,673
+current result is defer
+
+13
+00:00:28,673 --> 00:00:31,324
+allocation and revise the system before
+
+14
+00:00:31,324 --> 00:00:34,215
+use. Now, I'm going to
+
+15
+00:00:34,215 --> 00:00:35,661
+go into evidence.
+
+16
+00:00:37,749 --> 00:00:39,837
+Amazon's inputs come from its annual
+
+17
+00:00:39,837 --> 00:00:41,845
+filings and published spending outlook
+
+18
+00:00:41,845 --> 00:00:44,737
+with a February 6, 2026 cutoff.
+
+19
+00:00:45,168 --> 00:00:47,417
+The fund data contains 60 monthly
+
+20
+00:00:47,417 --> 00:00:49,184
+adjusted prices through September,
+
+21
+00:00:49,666 --> 00:00:52,076
+producing 59 returns. These
+
+22
+00:00:52,558 --> 00:00:54,405
+different dates make this a historical
+
+23
+00:00:54,405 --> 00:00:57,136
+rehearsal, not a current investment
+
+24
+00:00:57,136 --> 00:00:59,907
+snapshot. The
+
+25
+00:00:59,907 --> 00:01:02,116
+inflation signal uses the latest
+
+26
+00:01:02,678 --> 00:01:05,208
+eligible archived ALFRED vintage before
+
+27
+00:01:05,208 --> 00:01:07,898
+the portfolio cutoff, comparing levels 12
+
+28
+00:01:07,898 --> 00:01:10,388
+months apart within the same vintage.
+
+29
+00:01:11,392 --> 00:01:13,962
+That prevents substituting later revisions.
+
+30
+00:01:14,203 --> 00:01:16,372
+Missing vintage evidence stops the search.
+
+31
+00:01:16,774 --> 00:01:19,745
+File hashes also detect changes
+
+32
+00:01:19,745 --> 00:01:22,115
+to documented inputs. They do not prove the
+
+33
+00:01:22,115 --> 00:01:23,199
+source is correct.
+
+34
+00:01:25,589 --> 00:01:27,912
+Scroll down to open linked statement detail,
+then
+
+35
+00:01:27,912 --> 00:01:28,793
+pick Cash Flow.
+
+36
+00:01:30,555 --> 00:01:32,478
+Revenue and operating assumptions drive
+
+37
+00:01:32,478 --> 00:01:34,480
+income, depreciation and working capital.
+
+38
+00:01:34,480 --> 00:01:37,424
+Operating cash flow equals net
+
+39
+00:01:37,424 --> 00:01:39,226
+income plus depreciation and stock
+
+40
+00:01:39,226 --> 00:01:41,508
+compensation, minus the increase in your
+
+41
+00:01:41,508 --> 00:01:43,591
+working capital. In the base scenario,
+
+42
+00:01:43,591 --> 00:01:46,394
+roughly $165.1 billion
+
+43
+00:01:46,394 --> 00:01:48,957
+of operating cash flow faces $200 billion of
+
+44
+00:01:48,957 --> 00:01:50,880
+cash spending. Coverage is
+
+45
+00:01:52,442 --> 00:01:55,205
+0.826 times and cash after
+
+46
+00:01:55,205 --> 00:01:58,008
+spending is negative 34.87
+
+47
+00:01:58,008 --> 00:01:58,569
+billion.
+
+48
+00:02:00,842 --> 00:02:03,244
+Cash is computed last. Opening cash,
+
+49
+00:02:03,325 --> 00:02:05,087
+operating cash flow, investment
+
+50
+00:02:05,167 --> 00:02:07,249
+spending and financing determine closing
+
+51
+00:02:07,249 --> 00:02:10,013
+cash. Borrowing fills a modeled
+
+52
+00:02:10,013 --> 00:02:11,975
+shortfall against the cash floor, subject to
+
+53
+00:02:11,975 --> 00:02:13,577
+a ceiling. The balance sheet and the cash-
+
+54
+00:02:13,577 --> 00:02:15,299
+flow statement must reconcile.
+
+55
+00:02:17,942 --> 00:02:19,864
+Economic free cash flow to the firm is
+
+56
+00:02:19,864 --> 00:02:21,947
+different. It retains stock compensation
+
+57
+00:02:21,947 --> 00:02:24,109
+as a cost and includes finance-lease
+
+58
+00:02:24,109 --> 00:02:26,432
+investment. That result is negative
+
+59
+00:02:26,552 --> 00:02:29,516
+$56.85 billion. The
+
+60
+00:02:29,516 --> 00:02:31,038
+app checks the bridge between these
+
+61
+00:02:31,038 --> 00:02:33,240
+measures. A failed accounting check
+
+62
+00:02:33,481 --> 00:02:35,443
+blocks progression. Passing checks
+
+63
+00:02:35,443 --> 00:02:36,845
+establish consistency,
+
+64
+00:02:39,248 --> 00:02:41,330
+not that Amazon's investments will pay
+
+65
+00:02:41,410 --> 00:02:43,773
+off. This capstone does not calculate a
+
+66
+00:02:43,773 --> 00:02:46,016
+share price valuation.
+
+67
+00:02:47,257 --> 00:02:50,101
+Now I'm going to go to portfolio.
+
+68
+00:02:55,747 --> 00:02:57,590
+Monthly returns are adjusted price
+
+69
+00:02:57,590 --> 00:02:59,512
+divided by the previous month's price,
+
+70
+00:02:59,512 --> 00:03:02,075
+minus 1. The engine multiplies their mean
+
+71
+00:03:02,075 --> 00:03:04,638
+by 12 and their sample standard deviation
+
+72
+00:03:04,878 --> 00:03:07,521
+by a square root of 12. Portfolio return
+
+73
+00:03:07,521 --> 00:03:09,163
+is the weighted mean. Portfolio
+
+74
+00:03:09,163 --> 00:03:10,765
+volatility is a square root of the
+
+75
+00:03:10,765 --> 00:03:13,529
+weighted variances and all the covariance
+
+76
+00:03:13,529 --> 00:03:16,172
+terms. So correlation matters.
+
+77
+00:03:16,763 --> 00:03:19,606
+It tries every long-only allocation in five-
+
+78
+00:03:19,606 --> 00:03:21,769
+percentage-point steps. Equal weight and
+
+79
+00:03:21,769 --> 00:03:23,771
+inverse volatility provide transparent
+
+80
+00:03:23,771 --> 00:03:26,374
+comparisons. Eligible mixes must clear
+
+81
+00:03:26,374 --> 00:03:29,258
+the net-return target, the 10% annual volatility
+
+82
+00:03:29,258 --> 00:03:31,220
+ceiling and the effective BIL reserve
+
+83
+00:03:31,220 --> 00:03:33,863
+floor. One-way turnover is half the sum
+
+84
+00:03:33,863 --> 00:03:35,585
+of absolute weight changes from the
+
+85
+00:03:35,585 --> 00:03:38,268
+starting holdings. Turnover times the
+
+86
+00:03:38,268 --> 00:03:40,471
+cost rate gives the switching deduction.
+
+87
+00:03:40,871 --> 00:03:43,595
+10 basis points is 0.1%
+
+88
+00:03:43,915 --> 00:03:44,876
+per dollar switched.
+
+89
+00:03:46,578 --> 00:03:49,382
+This is a one-time deduction, not
+
+90
+00:03:49,422 --> 00:03:51,744
+an annual management fee. The
+
+91
+00:03:52,265 --> 00:03:55,068
+BIL minimum is 3%, raised
+
+92
+00:03:55,068 --> 00:03:57,872
+to 10% when the historical inflation signal
+
+93
+00:04:00,595 --> 00:04:03,398
+reaches 3%. Now I want to
+
+94
+00:04:03,398 --> 00:04:05,561
+go into mandate and uncertainty.
+
+95
+00:04:13,901 --> 00:04:16,704
+Here we go. My mandate is 3% above
+
+96
+00:04:16,704 --> 00:04:18,386
+inflation over five years with no
+
+97
+00:04:18,386 --> 00:04:20,149
+withdrawals. Compounding that goal with
+
+98
+00:04:20,149 --> 00:04:23,072
+the 2.5% planning inflation
+
+99
+00:04:23,072 --> 00:04:25,715
+assumption gives a 5.575%
+
+100
+00:04:26,196 --> 00:04:28,559
+nominal hurdle. Planning inflation is
+
+101
+00:04:28,559 --> 00:04:30,601
+separate from the historical CPI. An
+
+102
+00:04:30,601 --> 00:04:33,004
+annual arithmetic screen does not
+
+103
+00:04:33,725 --> 00:04:36,048
+establish five-year compounding success.
+
+104
+00:04:36,738 --> 00:04:39,061
+The nominal candidate estimates 5.655% net
+
+105
+00:04:39,061 --> 00:04:41,704
+return. Its conservative bound is only
+
+106
+00:04:41,704 --> 00:04:43,466
+2.098%. Ordinary
+
+107
+00:04:43,787 --> 00:04:45,229
+constraints admit
+
+108
+00:04:46,190 --> 00:04:48,633
+3,665 mixes. The
+
+109
+00:04:48,633 --> 00:04:51,276
+uncertainty screen admits none. The
+
+110
+00:04:51,276 --> 00:04:54,079
+method uses 5,000 joint block resamples
+
+111
+00:04:54,079 --> 00:04:56,242
+with three-month blocks. Sampling funds
+
+112
+00:04:56,242 --> 00:04:58,124
+together preserves their co-movement.
+
+113
+00:04:59,245 --> 00:05:01,488
+Simultaneous lower bounds
+
+114
+00:05:02,169 --> 00:05:04,051
+address uncertainty across the funds
+
+115
+00:05:04,051 --> 00:05:06,114
+before choosing a mix. rather than
+
+116
+00:05:06,114 --> 00:05:08,436
+checking only the winner. The approximate
+
+117
+00:05:08,597 --> 00:05:11,320
+90% procedure is not a guarantee about
+
+118
+00:05:11,320 --> 00:05:13,723
+future returns. Shorter windows produce
+
+119
+00:05:14,684 --> 00:05:16,887
+qualifying replacement mixes, but the
+
+120
+00:05:16,887 --> 00:05:18,729
+fixed base candidate fails the
+
+121
+00:05:18,729 --> 00:05:21,092
+uncertainty screen in every tested case.
+
+122
+00:05:21,452 --> 00:05:23,174
+Choosing the favorable window would hide
+
+123
+00:05:23,174 --> 00:05:25,577
+instability. I keep the full history
+
+124
+00:05:25,577 --> 00:05:27,700
+result and defer allocation. Now
+
+125
+00:05:33,326 --> 00:05:34,968
+I'm going to go here. I'm going to
+
+126
+00:05:34,968 --> 00:05:36,450
+restore to original base.
+
+127
+00:05:40,054 --> 00:05:41,576
+I am temporarily restoring the original
+
+128
+00:05:41,576 --> 00:05:43,498
+case to show the connection. Its
+
+129
+00:05:43,498 --> 00:05:46,462
+portfolio passes the old mandate, but the
+
+130
+00:05:46,462 --> 00:05:48,464
+combined decision still requires review
+
+131
+00:05:48,464 --> 00:05:50,227
+because Amazon's operating cash flow does
+
+132
+00:05:50,227 --> 00:05:52,229
+not cover spending and the evidence
+
+133
+00:05:52,389 --> 00:05:54,842
+review raises concerns. Corporate
+
+134
+00:05:54,842 --> 00:05:57,045
+coverage and borrowing feed the review
+
+135
+00:05:57,045 --> 00:05:58,607
+rules when the candidate holds the
+
+136
+00:05:58,607 --> 00:06:00,889
+designated growth-equity funds. They do
+
+137
+00:06:00,889 --> 00:06:03,613
+not become invented ETF
+
+138
+00:06:03,613 --> 00:06:05,495
+return forecasts. Those funds are
+
+139
+00:06:05,495 --> 00:06:07,898
+monitoring proxies, not measured Amazon
+
+140
+00:06:07,898 --> 00:06:10,741
+exposure. This contradiction test proves
+
+141
+00:06:10,741 --> 00:06:13,544
+that a portfolio pass alone cannot clear
+
+142
+00:06:13,544 --> 00:06:14,065
+the system.
+
+143
+00:06:15,435 --> 00:06:18,176
+So now I'm going to go to the AI review
+
+144
+00:06:19,184 --> 00:06:20,918
+and scroll through the exact prompt. The
+
+145
+00:06:20,918 --> 00:06:22,530
+Purdue AI call interprets whether
+
+146
+00:06:22,530 --> 00:06:24,102
+management's narrative supports the cash-
+
+147
+00:06:24,102 --> 00:06:26,360
+flow assumptions. Python owns the
+
+148
+00:06:26,360 --> 00:06:28,416
+calculations. The response must match
+
+149
+00:06:28,416 --> 00:06:30,149
+the current input fingerprint, use
+
+150
+00:06:30,149 --> 00:06:31,641
+supported quotations and meet the
+
+151
+00:06:31,641 --> 00:06:33,898
+required structure. The guard also rejects
+
+152
+00:06:33,898 --> 00:06:36,075
+numerical digits in the interpretation
+
+153
+00:06:36,075 --> 00:06:38,091
+fields. It cannot prove the reasoning is
+
+154
+00:06:38,091 --> 00:06:40,509
+sound. So,
+
+155
+00:06:41,074 --> 00:06:43,664
+An earlier response failed the checks, and that
+
+156
+00:06:43,664 --> 00:06:45,720
+failure was preserved. The corrected
+
+157
+00:06:45,720 --> 00:06:47,856
+original review still says insufficient
+
+158
+00:06:47,856 --> 00:06:49,428
+evidence, which is
+
+159
+00:06:51,121 --> 00:06:54,105
+right here. My challenge was
+
+160
+00:06:54,105 --> 00:06:57,007
+that a spending plan does not prove
+
+161
+00:06:57,007 --> 00:06:59,305
+investment returns. Changing the inputs
+
+162
+00:06:59,305 --> 00:07:01,361
+invalidates this saved review,
+
+163
+00:07:01,683 --> 00:07:04,505
+so the revised mandate needs a new
+
+164
+00:07:04,747 --> 00:07:05,795
+matched review.
+
+165
+00:07:08,618 --> 00:07:11,425
+So now I am going to load locked $210
+
+166
+00:07:11,425 --> 00:07:12,307
+billion inputs.
+
+167
+00:07:15,274 --> 00:07:16,717
+So the saved experiment raises the
+
+168
+00:07:16,717 --> 00:07:19,042
+starting spending from $200 to $210
+
+169
+00:07:19,042 --> 00:07:20,766
+billion. My prediction was committed
+
+170
+00:07:20,766 --> 00:07:23,733
+before the run. Coverage falls to
+
+171
+00:07:23,773 --> 00:07:26,420
+0.787 times, inside my predicted range.
+
+172
+00:07:26,660 --> 00:07:29,547
+Depreciation as well as taxes
+
+173
+00:07:29,547 --> 00:07:31,351
+also recalculate so cash flow doesn't
+
+174
+00:07:31,351 --> 00:07:32,594
+remain exactly fixed.
+
+175
+00:07:35,351 --> 00:07:35,752
+In
+
+176
+00:07:39,520 --> 00:07:42,447
+2027, cash before new borrowing falls
+
+177
+00:07:42,447 --> 00:07:45,174
+below the $25 billion floor. About
+
+178
+00:07:45,174 --> 00:07:48,101
+$1.22 billion of borrowing fills the gap.
+
+179
+00:07:48,341 --> 00:07:51,148
+This is modeled funding, not committed
+
+180
+00:07:51,148 --> 00:07:54,115
+lender capacity. Each
+
+181
+00:07:54,115 --> 00:07:56,761
+run passes 29 accounting and funding
+
+182
+00:07:56,761 --> 00:07:57,322
+checks.
+
+183
+00:07:59,166 --> 00:08:02,053
+Input-isolation checks
+
+184
+00:08:02,945 --> 00:08:04,469
+confirm the intended change, and
+
+185
+00:08:04,469 --> 00:08:06,474
+restoring base reproduces the original
+
+186
+00:08:06,474 --> 00:08:08,799
+results. Portfolio weights
+
+187
+00:08:09,040 --> 00:08:11,125
+stay unchanged because their independent
+
+188
+00:08:11,125 --> 00:08:13,610
+inputs stay fixed. The saved portfolio
+
+189
+00:08:14,011 --> 00:08:16,016
+pass belongs to the old mandate.
+
+190
+00:08:16,898 --> 00:08:19,544
+The changed-input AI review is rejected, as
+
+191
+00:08:19,544 --> 00:08:22,351
+required. Now I'm
+
+192
+00:08:22,351 --> 00:08:24,516
+going to load the revised mandate.
+
+193
+00:08:30,570 --> 00:08:32,294
+It's still loading, my apologies.
+
+194
+00:08:34,259 --> 00:08:36,945
+Now then I'm going to go to evidence.
+
+195
+00:08:41,756 --> 00:08:43,921
+The saved validation reports 69
+
+196
+00:08:44,242 --> 00:08:46,648
+passing automated tests and nine
+
+197
+00:08:46,648 --> 00:08:48,853
+dashboard workflow checks. They cover
+
+198
+00:08:48,853 --> 00:08:51,219
+accounting failures, stale AI reviews,
+
+199
+00:08:51,219 --> 00:08:53,023
+and mandate behavior. The README
+
+200
+00:08:53,023 --> 00:08:55,148
+explains how to reproduce the saved study.
+
+201
+00:08:55,388 --> 00:08:57,834
+The source files and visible outputs let
+
+202
+00:08:57,834 --> 00:09:00,270
+another analyst inspect it. Independent
+
+203
+00:09:00,270 --> 00:09:02,315
+capstone reproduction and revised input
+
+204
+00:09:02,435 --> 00:09:05,322
+AI review remain pending. Source limitations
+
+205
+00:09:05,322 --> 00:09:07,246
+also remain. No actual
+
+206
+00:09:07,567 --> 00:09:10,373
+paper portfolio value has been supplied,
+
+207
+00:09:10,614 --> 00:09:13,380
+so observed drawdown is not known. The
+
+208
+00:09:13,380 --> 00:09:15,866
+10% drawdown rule pauses
+
+209
+00:09:15,866 --> 00:09:18,553
+decisions; it does not cap losses. I
+
+210
+00:09:18,553 --> 00:09:21,439
+therefore continue
+
+211
+00:09:21,991 --> 00:09:23,554
+continue paper research, defer
+
+212
+00:09:23,554 --> 00:09:25,920
+allocation, and revise before decision use.
+
+213
+00:09:26,321 --> 00:09:28,807
+A better-looking estimate alone would not
+
+214
+00:09:28,807 --> 00:09:31,373
+reverse that decision. The uncertainty,
+
+215
+00:09:31,373 --> 00:09:33,417
+evidence, and independent validation need
+
+216
+00:09:33,417 --> 00:09:36,264
+to hold up together. Thank you very much.

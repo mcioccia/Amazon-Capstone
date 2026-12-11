@@ -1,0 +1,20 @@
+OpenAI Codex performed this automated submission audit. Matt owns the analysis and decision. Educational purposes only; not financial or investment advice. This is not a human partner cold run.
+Command: python run_uncertainty.py
+
+I used OpenAI Codex to implement and test this analysis. I own the decision. Educational purposes only; not financial or investment advice.
+Revised base: nominal 3665; uncertainty 0
+Target -1.0 pp: nominal 5987; uncertainty 0
+Target +1.0 pp: nominal 1797; uncertainty 0
+Legacy 7.49% target: nominal 655; uncertainty 0
+Window 48 months: nominal 19047; uncertainty 3364
+Window 36 months: nominal 21666; uncertainty 1286
+Cost 25 bp: nominal 3552; uncertainty 0
+Cost 50 bp: nominal 3366; uncertainty 0
+BIL floor 20%: nominal 3665; uncertainty 0
+Volatility ceiling 9%: nominal 2028; uncertainty 0
+Earlier CPI vintage: nominal 3665; uncertainty 0
+Blocks 6 months: nominal 3665; uncertainty 0
+Blocks 12 months: nominal 3665; uncertainty 0
+95% simultaneous bounds: nominal 3665; uncertainty 0
+Saved: C:\Users\mac10\Documents\Codex\capstone-submission-audit-20261210\outputs\mandate-2026-12-10
+

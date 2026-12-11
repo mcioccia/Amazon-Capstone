@@ -2,14 +2,14 @@
 
 **Educational purposes only. Not financial or investment advice.**
 
-# Capstone manifest — incomplete
+# Capstone submission manifest — remaining checks identified
 
-**Public repository:** [mcioccia/Amazon-Capstone](https://github.com/mcioccia/Amazon-Capstone), created December 3, 2026. The links below point to the working files. A final submission commit and video URLs remain pending; nothing is represented as submitted.
+**Public repository:** [mcioccia/Amazon-Capstone](https://github.com/mcioccia/Amazon-Capstone), created December 3, 2026. The links below point to the working files. All three video URLs and transcript records are included in this repository update. Audio/caption verification and the human checks below remain open; nothing is represented as submitted to Brightspace. The [readiness audit](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/submission-readiness.md) distinguishes required hand-in work from limits on decision use.
 
 | Required evidence | GitHub location | Status |
 | --- | --- | --- |
 | Runnable app and README | [app.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/app.py), [README.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/README.md), [requirements.txt](https://github.com/mcioccia/Amazon-Capstone/blob/main/requirements.txt) | Dashboard refreshed with locked-test view; automated checks pass; fresh partner cold run pending |
-| Corporate/investment integration | [corporate.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/corporate.py), [allocation.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/allocation.py), [portfolio.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/portfolio.py), [monitor.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/monitor.py); [docs/decision-memo.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/decision-memo.md) | Implemented; Matt approved the paper-pilot policy and Pilot / Revise decision on December 3 |
+| Corporate/investment integration | [corporate.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/corporate.py), [allocation.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/allocation.py), [portfolio.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/portfolio.py), [monitor.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/monitor.py); [docs/decision-memo.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/decision-memo.md) | Implemented; December 3 paper-pilot policy retained as history; current December 10 action is defer allocation and system decision is revise before use |
 | Load-bearing AI call | [ai_review.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/ai_review.py), function `review_with_purdue`; [outputs/ai-review-gpt-oss-2026-12-02.json](https://github.com/mcioccia/Amazon-Capstone/blob/main/outputs/ai-review-gpt-oss-2026-12-02.json) | Actual Purdue run saved; insufficient evidence assessment |
 | AI guard and challenge | [ai_review.py](https://github.com/mcioccia/Amazon-Capstone/blob/main/ai_review.py), functions `validate_response`, `accepted_review`; [docs/ai-review-challenge.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/ai-review-challenge.md); [outputs/ai-review-completed-2026-12-02.json](https://github.com/mcioccia/Amazon-Capstone/blob/main/outputs/ai-review-completed-2026-12-02.json); [outputs/ai-review-history-2026-12-02.json](https://github.com/mcioccia/Amazon-Capstone/blob/main/outputs/ai-review-history-2026-12-02.json) | Original failure, corrected base response and Matt's critique saved; revised-input review pending because the new target invalidates the archived review |
 | Visible results | [Full current study](https://github.com/mcioccia/Amazon-Capstone/blob/main/outputs/mandate-2026-12-10/analysis.json), [current visible result](https://github.com/mcioccia/Amazon-Capstone/blob/main/outputs/mandate-2026-12-10/visible-result.md) | December 10 revised mandate; no qualifying full-history mix; original locked evidence preserved |
@@ -25,10 +25,43 @@
 | Professional-feature research | [docs/professional-feature-research.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/professional-feature-research.md), [docs/analyst-guide.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/analyst-guide.md) | Primary-source rationale and explanation guide saved |
 | Source and reuse evidence | [docs/data-and-reuse.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/data-and-reuse.md), [docs/independent-source-check.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/independent-source-check.md), [docs/evidence/amazon-2026-capex-source-check.png](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/evidence/amazon-2026-capex-source-check.png), [data/reuse-ledger.json](https://github.com/mcioccia/Amazon-Capstone/blob/main/data/reuse-ledger.json) | Matt's exact source-check paragraph and unaltered screenshot saved December 3; assistance and limits disclosed |
 | Launch-post draft, about 800 words | [docs/launch-post.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/launch-post.md) | Draft prepared; Matt review pending; not published |
-| Video 1 — build with AI | YouTube, at most 6 minutes | Not recorded |
-| Video 2 — technical overview | YouTube, at most 10 minutes | Not recorded |
-| Video 3 — committee, live app opening | YouTube, at most 8 minutes | Not recorded |
-| Corrected transcripts and captions | Pending: recording transcripts not created | Not recorded |
-| Face visible and logged-out access checks | All three videos | Pending |
+| Video 1 — build with AI | [Final Project Vid 1](https://youtu.be/_JAZ9Qz9TeY) | **4:56**, Unlisted; signed-out playback checked December 10. Webcam visible in sampled frames. Edited transcript and captions included; three script-based restorations need audio confirmation; caption upload pending |
+| Video 2 — technical overview | [Final Project Vid 2](https://youtu.be/BFJdkSCaDis) | **9:37**, Unlisted; signed-out playback checked December 10; webcam visible in sampled frames. Script-aligned transcript included; audio confirmation, timing preview and selectable caption upload pending |
+| Video 3 — committee, live app opening | [Final Project Vid 3](https://youtu.be/phLVjnjhNz8) | **7:10**, Unlisted; signed-out playback checked December 10; dashboard visible at opening and changed-input result visible at 1:26; webcam visible in sampled frames. Script-aligned transcript included; audio confirmation and selectable caption upload pending |
+| Corrected transcripts and captions | Video 1: [transcript](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/transcript-video-1.md), [captions](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/captions-video-1-corrected.srt), [review](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/video-1-review.md); Video 2: [transcript](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/transcript-video-2.md), [captions](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/captions-video-2-youtube-draft.srt), [review](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/video-2-review.md); Video 3: [transcript](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/transcript-video-3.md), [captions](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/captions-video-3-corrected.srt), [review](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/video-3-review.md) | All three edited with disclosed script restorations; selectable YouTube captions unavailable at checks. Video 2 timing is provisional; all caption tracks need audio preview and publishing |
+| Face visible and logged-out access checks | Video 1: [watch link](https://youtu.be/_JAZ9Qz9TeY); Video 2: [watch link](https://youtu.be/BFJdkSCaDis); Video 3: [watch link](https://youtu.be/phLVjnjhNz8) | All three signed-out playback and webcam spot checks passed; continuous webcam presence not audited |
+| Fresh Capstone human reproduction | [cold-run.md](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/cold-run.md) | Pending; blank reviewer form, not claimed completed |
+| Automated fresh-download audit | [readiness report](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/submission-readiness.md), [executed audit results](https://github.com/mcioccia/Amazon-Capstone/blob/main/outputs/submission-audit-2026-12-10/audit-results.json) | Python 3.12 clean install; 69 tests, nine app workflows, exact 14-case financial reproduction and server startup pass; separate from human reproduction |
 
 Attach the final decision memo, validation record and launch-post Markdown files to Brightspace as required. Keep the AI/ownership and education statements at the opening of README, memo, each video and launch-post draft.
+
+## Video 1 timestamp index
+
+00:02 opening and disclosures · 00:36 reused components · 01:12 AI interpretation · 01:33 rejected response and correction · 02:16 locked spending test · 03:04 mandate and uncertainty · 04:08 validation · 04:29 conclusion.
+
+The Video 1 link, edited transcript and captions are included in this update; the three script-based restorations require an audio check, and the selectable YouTube caption track still needs publishing. The video is not marked fully caption-verified.
+
+## Video 2 timestamp index — approximate
+
+00:00 opening and disclosures · 00:38 sources and timing · 01:26 linked statements · 02:47 portfolio calculations · 04:14 mandate and uncertainty · 05:33 integration · 06:15 AI safeguards · 07:09 locked test · 08:22 validation and conclusion.
+
+The Video 2 link and 9:37 duration are recorded. The transcript uses disclosed script-based restorations at Matt’s request. The supplied SRT timeline differs from the uploaded video; a provisional timing adjustment needs preview. Selectable YouTube captions remain pending. See [Video 2 review](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/video-2-review.md).
+
+## Video 3 timestamp index — approximate
+
+00:01 opening and disclosures · 00:34 live spending stress · 01:46 return to revised mandate · 02:47 baselines and uncertainty · 03:34 estimation-window stress · 04:20 integration and AI review · 05:27 evidence limits · 06:11 monitoring and committee ask.
+
+The Video 3 link and 7:10 duration are recorded. The app appears at the opening, and the presenter is visible in sampled opening, test, middle and closing-section frames. The transcript contains disclosed script restorations at Matt's request, including 83% and thousands (the saved nominal count is 3,665). Original caption timing is retained; audio preview and selectable caption publishing remain pending. See [Video 3 review](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/video-3-review.md).
+
+## Reviewed package and frozen-file checklist
+
+The recorded application and financial inputs are from [app commit 1d086a2](https://github.com/mcioccia/Amazon-Capstone/tree/1d086a213bed0da780bbf648f0ff6a75ca0bc23f). This submission update changes documentation and adds evidence only; it does not change the model, archived test or the results shown in the videos. The Git commit containing this manifest identifies this document package. After completing the remaining checks, submit links to that final commit instead of relying on a moving branch.
+
+- [x] [README and startup instructions](https://github.com/mcioccia/Amazon-Capstone/blob/main/README.md), [dependencies](https://github.com/mcioccia/Amazon-Capstone/blob/main/requirements.txt), source code and visible outputs included.
+- [x] [Decision memo](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/decision-memo.md), [validation and AI use](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/validation-and-ai-use.md), [launch-post draft](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/launch-post.md) and [locked record](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/locked-changed-input.md) included.
+- [x] Three video links, durations, timestamp indices, transcript edits and original SRT evidence included above.
+- [x] [Automated submission audit](https://github.com/mcioccia/Amazon-Capstone/blob/main/docs/submission-readiness.md) reports actual checks and unresolved items; it does not claim to be a partner cold run.
+- [ ] Matt checks the script-based transcript restorations against the recordings and publishes selectable captions.
+- [ ] Fresh Capstone reviewer reproduction is recorded with commands, first failure or none, elapsed time and changed-control result.
+- [ ] Matt approves the final memo and launch-post draft; current-input AI and provenance limits are retained or resolved honestly.
+- [ ] Final links checked; the same Markdown records attached in Brightspace; submission receipt saved.

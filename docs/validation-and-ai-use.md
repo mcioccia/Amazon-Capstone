@@ -2,7 +2,7 @@
 
 **Educational purposes only. Not financial or investment advice.**
 
-# Validation and AI use — in progress
+# Validation and AI use — recorded checks and open items
 
 ## Executed development checks
 
@@ -63,7 +63,7 @@ The base financial values remain unchanged. The new [deeper diagnostics](../outp
 - Student source check recorded December 3: [Matt's exact paragraph and screenshot](independent-source-check.md) document the capital-spending input comparison and his Pilot interpretation. AI assistance and screenshot limitations are disclosed. Assistant reconciliation of other historical numbers remains separately labeled.
 - The prediction was committed and verified before the December 6 capex test; the result and chronology are complete in [the record](locked-changed-input.md). Matt states that he independently wrote the final prediction with AI off; his [post-run authorship clarification](prediction-authorship-clarification.md) records that statement and the earlier AI setup and spelling assistance. The public commit establishes timing; it does not independently verify the writing process.
 - Partner cold run of this capstone: pending. Prior Project 2 reproduction does not establish this app's reproducibility.
-- Final videos, transcripts and final access checks: pending. The [launch-post draft](launch-post.md) is prepared for Matt’s review; it is not published.
+- All three videos and edited transcripts are recorded in the [manifest](manifest.md). Durations and signed-out playback passed spot checks on December 10. Audio confirmation of script restorations and selectable caption publishing remain pending. The [launch-post draft](launch-post.md) is prepared for Matt’s review; public posting is optional.
 
 ## Human reproduction record — do not complete without a real run
 
@@ -101,4 +101,14 @@ The study uses 5,000 joint circular block resamples, three-month blocks, seed 43
 
 Commands: `python run_uncertainty.py`, `python verify.py`, `python check_dashboard.py`. Validation: 69 unit tests and nine automated dashboard workflows pass. Tests cover the exact inflation conversion, joint blocks and reproducibility, missing NAV versus a true drawdown observation, the inclusive 10% pause boundary, costs, infeasibility, shorter-window eligibility, corporate-failure precedence and preserved archive hashes. A deterministic zero-return path checks five-year costs and inflation arithmetic. The app correctly rejects the archived AI review for changed inputs. This is automated evidence, not a partner cold run.
 
-[Computed report](uncertainty-analysis.md), [machine-readable evidence and hashes](../outputs/mandate-2026-12-10/analysis.json), [UI checks](../outputs/mandate-2026-12-10/ui-checks.json). Bounds are approximate and model-dependent; resampling shares are not forecast probabilities. Covariance error, structural changes and inflation shocks are not fully modeled. Yahoo redistribution terms and the missing October 2025 CPI observation remain unresolved. A fresh input-matched AI review, Capstone cold run, final recordings and access checks remain pending.
+[Computed report](uncertainty-analysis.md), [machine-readable evidence and hashes](../outputs/mandate-2026-12-10/analysis.json), [UI checks](../outputs/mandate-2026-12-10/ui-checks.json). Bounds are approximate and model-dependent; resampling shares are not forecast probabilities. Covariance error, structural changes and inflation shocks are not fully modeled. Yahoo redistribution terms and the missing October 2025 CPI observation remain unresolved. A fresh input-matched AI review, Capstone cold run, transcript audio checks and selectable caption publishing remain pending. All three recordings are now linked in the manifest.
+
+## December 10 — video records and submission audit
+
+OpenAI Codex edited Matt's supplied SRT exports and prepared the submission audit. Matt requested script alignment for unclear phrases; the edited transcripts explicitly identify material restorations and retain the originals and correction logs. This is not independent audio transcription or confirmation that the restored wording was spoken. No model inputs, prediction text or financial results were changed in this publication pass.
+
+Videos 1–3 are **4:56**, **9:37** and **7:10**, within their respective limits. Signed-out playback worked and Matt's face is visible in sampled frames. Video 3 opens on the running dashboard and shows the changed-input case. Selectable captions were unavailable at inspection even though text is burned into the image. Continuous webcam presence and all spoken numbers still need Matt's review.
+
+The [submission audit](submission-readiness.md) records a separate fresh-download automated reproduction and its actual results. It does not replace a human reviewer, invent a cold-run note or certify a grade. See the [human cold-run form](cold-run.md) for the still-missing record. The app continues to reject the archived AI response for revised inputs; these documentation updates do not change that guard or claim a new call.
+
+The fresh GitHub checkout audit succeeded on Python 3.12.14 with newly installed dependencies: **69 unit tests**, **nine automated dashboard workflows**, all **14 uncertainty cases** reproduced exactly apart from execution timestamps, and a real local Streamlit server returned healthy/page HTTP 200 responses. [Executed metadata](../outputs/submission-audit-2026-12-10/audit-results.json) records the tested commit, commands, timings and scope. The original saved study and experiment files were not overwritten. The assistant used the installed Python executable because the host's launcher did not register it; README now explains this setup fallback. This remains automated evidence, not Matt's partner record.

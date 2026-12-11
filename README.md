@@ -16,13 +16,15 @@ The application runs offline without an API key. The [actual Purdue review and c
 
 ## Start the app
 
-Use Python 3.12. Download this folder, open PowerShell in it, and run:
+Install Python 3.12 first and confirm `py -3.12 --version` works. Download this folder, open PowerShell in it, and run:
 
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
+
+If the Windows launcher does not find Python 3.12, install it or use the full path to your Python 3.12 executable in the first command. The remaining commands use the new local environment.
 
 Open the local URL printed by Streamlit. If the default port is busy, append `--server.port 8510`. Do not run from inside the `.venv` folder.
 
@@ -93,7 +95,18 @@ The [research record](docs/professional-feature-research.md) cites CFA Institute
 - [Dashboard operation and verification](docs/dashboard-update.md)
 - [Pre-run prediction and completed comparison](docs/locked-changed-input.md) — chronology verified. Matt states the final prediction was independently written with AI off; see the dated [authorship clarification](docs/prediction-authorship-clarification.md), which also discloses earlier AI assistance. Original archived outputs retain their original labels.
 - [$210 billion test: before, after, borrowing and accounting checks](outputs/capex-210bn-2026-12-06/comparison.md)
-- [Submission manifest — incomplete](docs/manifest.md)
+- [Submission manifest and remaining checks](docs/manifest.md)
+- [December 10 submission-readiness audit](docs/submission-readiness.md)
+
+## Recorded presentations
+
+| Video | Recording | Duration / limit | Edited transcript |
+| --- | --- | --- | --- |
+| 1 — Built with AI | [YouTube](https://youtu.be/_JAZ9Qz9TeY) | 4:56 / 6:00 | [Transcript](docs/transcript-video-1.md) |
+| 2 — Technical overview | [YouTube](https://youtu.be/BFJdkSCaDis) | 9:37 / 10:00 | [Transcript](docs/transcript-video-2.md) |
+| 3 — Committee presentation, app opening | [YouTube](https://youtu.be/phLVjnjhNz8) | 7:10 / 8:00 | [Transcript](docs/transcript-video-3.md) |
+
+These transcripts contain disclosed script-based editorial restorations; audio confirmation and selectable YouTube caption publishing remain pending. Original SRT exports and correction logs are retained. The [manifest](docs/manifest.md) gives access checks, timestamp indices and caption links.
 
 ## What is reused and what changed
 

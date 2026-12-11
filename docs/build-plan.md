@@ -1,39 +1,23 @@
-**AI use:** OpenAI Codex helped organize this checklist. Matt owns the analysis and final decision.
+**AI use:** OpenAI Codex updated this checklist from the saved project records. Matt owns the analysis and final decision.
 
 **Educational purposes only. Not financial or investment advice.**
 
-# Remaining work — updated December 10, 2026
+# Remaining work — December 10, 2026
 
-Brightspace deadline supplied by Matt: **December 10, 2026**. The earlier December 4 target has passed. The working sequence now is to finish validation, freeze the version used on camera and complete the submission before the deadline. No recording or submission is marked completed without evidence.
+All three videos are recorded and included in the [manifest](manifest.md), with edited transcripts, original SRTs and disclosed script restorations. Model calculations and the locked experiment are unchanged. Use the [submission-readiness audit](submission-readiness.md) for the latest tested status.
 
-## Completed and preserved
+## Finish the hand-in evidence
 
-- Historical paper-pilot scope, monitoring policy and Pilot / Revise decision: approved December 3.
-- Actual Purdue review, original rejection, correction and Matt's exact challenge: saved December 2.
-- Matt's $200bn source check, screenshot and interpretation: saved December 3.
-- Prediction committed before the $210bn test; before/after/base-restoration results: December 6. Matt's statement about independently writing the final prediction is recorded in the authorship clarification.
-- Dashboard and committee documents updated to show the completed test. Frozen numerical engines and original experiment evidence are preserved.
+1. Replay the material transcript-restoration spots listed in each video review. Correct captions to the audio; if a number was misspoken, keep an explicit factual correction. Preview the provisional Video 2 timing.
+2. Publish a selectable English caption track for each video in YouTube Studio, then check all three while signed out. Burned-in text does not create a selectable transcript.
+3. Obtain the [fresh Capstone cold-run note](cold-run.md) from an actual reviewer using a clean download and only the README. Earlier Project 2 feedback and the automated check are separate evidence.
+4. Review the final [decision memo](decision-memo.md) and [launch-post draft](launch-post.md). Keep defer allocation / revise before decision use, the actual uncertainty result and the limitations consistent with the videos. Public posting of the launch draft is optional.
+5. Upload any completed human records, freeze the final commit, verify manifest links, and attach the same Markdown records in Brightspace. Confirm the exact deadline time there and save the submission receipt.
 
-## Next: review the revised result, then cold run
+## Evidence limits before decision use
 
-The approved mandate is now documented and the uncertainty study is executed. Full-history eligibility is zero; keep this honest result. The revised target invalidates the archived AI review, so obtain and challenge a new input-matched review before representing current evidence as complete. Resolve the recorded source-rights and CPI-data gaps separately; this change does not resolve them.
+A current-input Purdue review and human validation remain pending because the revised mandate invalidates the older review. Obtain a new review if possible, preserve its exact prompt/output and record the actual challenge. If the API fails, use the assignment's documented manual protocol. The actual December 2 review already remains part of the project evidence; do not describe it as accepted for the revised case.
 
-## Real partner cold run
+Historical source dates are not aligned into a current investment snapshot. Yahoo redistribution permission and the missing October 2025 CPI observation remain disclosed issues. Exact fund-level Amazon holdings and actual paper NAV are not supplied. Those limits support the existing defer/revise decision. Do not invent evidence, lower the target or change the recorded prediction to make the package appear complete.
 
-Send the repository link and nothing else. Ask the reviewer to use a fresh copy and only the README. Record their name/date, commit or download, commands, first failure or no failure, elapsed time, result location, a control changed and what happened. Save the real observations in `docs/validation-and-ai-use.md`. Fix any actual failure and retain the rerun. Automated app tests are separate evidence.
-
-## Before recording
-
-Matt reviews the final decision memo and the approximately 800-word launch-post draft. Resolve any disagreement about the conclusions. Freeze the code and record against that version. Do not change calculation assumptions or describe uncompleted checks as completed just to finish the package.
-
-| Video | Maximum length | Focus |
-| --- | --- | --- |
-| 1 | 6:00 | How the system was built with AI; reused work, repairs and actual challenge |
-| 2 | 10:00 | Technical overview; linked calculations, material shared input, guards, validation and limits |
-| 3 | 8:00 | Committee recommendation; open with the system running live, show the two-part decision and reversal conditions |
-
-Every video opens with the AI/ownership statement and education/not-investment-advice statement. Keep Matt's face visible. Upload Public or Unlisted to YouTube, correct transcripts to what was actually said, enable captions and test access while logged out. Record URLs, durations and timestamp indices in the manifest.
-
-## Final hand-in
-
-Check every manifest link, record the final repository commit, and attach the same decision memo, validation record and launch-post Markdown files to Brightspace. The launch post is a draft; public posting is optional. No new prediction is requested here merely because the earlier assistance is disclosed: keep the original record and Matt's authorship clarification visible.
+The original locked record and Matt's authorship clarification remain visible. A new prediction is not requested solely because earlier AI assistance is disclosed.
