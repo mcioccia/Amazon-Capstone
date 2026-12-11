@@ -30,7 +30,7 @@ The computation was performed in a separate fresh checkout. Its generated output
 
 | Requirement | Evidence and status |
 | --- | --- |
-| Runnable Python web app | README, pinned dependencies, actual server startup and automated app workflows pass. Fresh human reproduction remains pending. |
+| Runnable Python web app | README, pinned dependencies, actual server startup and automated app workflows pass. AJ Champman’s app opening is reported successful; fresh-copy details and the control test remain unconfirmed or unperformed. |
 | Corporate/investment integration and reuse | Amazon cash coverage/borrowing feed the committee gate; Project 1 and Project 2 attribution is retained in the reuse record. |
 | Generative-AI component, guard and challenge | `ai_review.py::review_with_purdue`, exact actual Purdue prompts/responses, rejected original, corrected response and Matt's challenge exist. The older review does not pass for the revised mandate; that gap stays explicit. |
 | Locked Changed-Input Record | Pre-run commit, preserved prediction, $200bn to $210bn change, actual result, diagnosis and exact restoration exist. Matt's authorship statement and prior assistance are disclosed; timing does not independently certify authorship. |
@@ -53,9 +53,9 @@ The review documents list every material restoration: [Video 1](video-1-review.m
 
 In **YouTube Studio → Subtitles → the video → English**, upload the SRT with timing, preview and publish. Then check signed out that the video plays and the caption/transcript control is available. Keep the video Public or Unlisted. Confirm your face remains visible throughout; this audit used spot checks only. Selectable captions were unavailable at the recorded checks for all three videos.
 
-### 2. Record a fresh human Capstone run
+### 2. Finish the reported human Capstone run
 
-Send your reviewer the repository and nothing else. They should use a clean copy and only the README, then fill in [cold-run.md](cold-run.md): date, commit, commands, first failure or none, elapsed time, result location, changed control and observed consequence. Keep any fix/rerun. The previous Project 2 run cannot be relabelled as a Capstone run. If you cannot obtain it before the deadline, disclose it as missing; do not invent it.
+Matt reports that AJ Champman opened the app on December 10 without problems and only opened it. This is saved in [cold-run.md](cold-run.md). Ask AJ to confirm a fresh download and README-only setup, supply the commands and elapsed time, and change one control while recording the actual before/after result. The changed-control check has not yet been performed. Preserve missing details as unconfirmed; neither the earlier Project 2 run nor the assistant’s automated audit can supply them.
 
 ### 3. Review the current-input AI gap
 

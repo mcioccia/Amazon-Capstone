@@ -10,7 +10,7 @@ All three videos are recorded and included in the [manifest](manifest.md), with 
 
 1. Replay the material transcript-restoration spots listed in each video review. Correct captions to the audio; if a number was misspoken, keep an explicit factual correction. Preview the provisional Video 2 timing.
 2. Publish a selectable English caption track for each video in YouTube Studio, then check all three while signed out. Burned-in text does not create a selectable transcript.
-3. Obtain the [fresh Capstone cold-run note](cold-run.md) from an actual reviewer using a clean download and only the README. Earlier Project 2 feedback and the automated check are separate evidence.
+3. Complete [AJ Champman’s reported startup check](cold-run.md): Matt reports no problems on December 10, but AJ only opened the app. Confirm fresh-download/README-only setup, record commands and time, and obtain one actual changed-control result. Earlier Project 2 feedback and the automated check remain separate evidence.
 4. Review the final [decision memo](decision-memo.md) and [launch-post draft](launch-post.md). Keep defer allocation / revise before decision use, the actual uncertainty result and the limitations consistent with the videos. Public posting of the launch draft is optional.
 5. Upload any completed human records, freeze the final commit, verify manifest links, and attach the same Markdown records in Brightspace. Confirm the exact deadline time there and save the submission receipt.
 
